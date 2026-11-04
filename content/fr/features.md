@@ -78,7 +78,9 @@ title: Tout ce dont vos usagers ont besoin pour trouver, filtrer et se déplacer
   ---
   icon: i-lucide-smartphone
   title: Mobile-first pour le terrain
-  image: /images/features/placeholder.svg
+  video: /images/features/mobile.webm
+  imagePosition: top
+  contain: true
   ---
   Interface conçue pour les agents de terrain, les bureaux d'information touristique et les visiteurs en déplacement. Navigation fluide sur smartphone, même en zone de faible connectivité.
   ::
@@ -87,7 +89,8 @@ title: Tout ce dont vos usagers ont besoin pour trouver, filtrer et se déplacer
   ---
   icon: i-lucide-share-2
   title: Favoris, partage et QR code
-  image: /images/features/placeholder.svg
+  video: /images/features/share.webm
+  imagePosition: top
   ---
   Sauvegardez vos points d'intérêt préférés, constituez des listes et partagez-les via URL ou QR code. Les agents de terrain peuvent générer des QR codes à distribuer sur place pour valoriser des sites spécifiques.
   ::

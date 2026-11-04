@@ -78,7 +78,9 @@ title: Everything your users need to find, filter and get around
   ---
   icon: i-lucide-smartphone
   title: Mobile-first for the field
-  image: /images/features/placeholder.svg
+  video: /images/features/mobile.webm
+  imagePosition: top
+  contain: true
   ---
   Interface designed for field agents, tourist information offices and visitors on the move. Smooth navigation on smartphones, even in low-connectivity areas.
   ::
@@ -87,7 +89,8 @@ title: Everything your users need to find, filter and get around
   ---
   icon: i-lucide-share-2
   title: Favorites, sharing and QR codes
-  image: /images/features/placeholder.svg
+  video: /images/features/share.webm
+  imagePosition: top
   ---
   Save your favorite points of interest, build lists and share them instantly via URL or QR code. Field agents can generate QR codes to distribute on-site to highlight specific locations.
   ::

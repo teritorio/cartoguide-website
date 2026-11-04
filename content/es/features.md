@@ -78,7 +78,9 @@ title: Todo lo que sus usuarios necesitan para buscar, filtrar y moverse
   ---
   icon: i-lucide-smartphone
   title: Mobile-first para el trabajo de campo
-  image: /images/features/placeholder.svg
+  video: /images/features/mobile.webm
+  imagePosition: top
+  contain: true
   ---
   Interfaz diseñada para agentes de campo, oficinas de información turística y visitantes en movimiento. Navegación fluida en smartphone, incluso en zonas de baja conectividad.
   ::
@@ -87,7 +89,8 @@ title: Todo lo que sus usuarios necesitan para buscar, filtrar y moverse
   ---
   icon: i-lucide-share-2
   title: Favoritos, compartir y código QR
-  image: /images/features/placeholder.svg
+  video: /images/features/share.webm
+  imagePosition: top
   ---
   Guarde sus puntos de interés favoritos, cree listas y compártalas al instante mediante URL o código QR. Los agentes de campo pueden generar códigos QR para distribuirlos in situ y destacar lugares específicos.
   ::
