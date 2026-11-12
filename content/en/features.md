@@ -50,7 +50,7 @@ title: Everything your users need to find, filter and get around
   icon: i-lucide-filter
   title: Category filtering
   video: /images/features/filters.webm
-  imagePosition: top left
+  imagePosition: top center
   ---
   Filter points of interest by category and sub-category: accommodation, restaurants, activities, public services, transport… Refine your selection with multi-level navigation and value-based filters (e.g. cuisine type, available facilities).
   ::
@@ -127,7 +127,8 @@ variant: secondary
   ---
   icon: i-lucide-route
   title: Cycling and hiking routes
-  image: /images/features/placeholder.svg
+  video: /images/features/routes.webm
+  imagePosition: top center
   ---
   Display routes with waypoints, elevation profiles and nearby facilities. GPX tracks from Geotrek or other sources are natively integrated.
   ::
@@ -136,7 +137,8 @@ variant: secondary
   ---
   icon: i-lucide-layers
   title: Map styles and 3D view
-  image: /images/features/placeholder.svg
+  video: /images/features/map-styles.webm
+  imagePosition: top right
   ---
   Choose from several MapLibre vector basemaps (tourism, city, food, cycling) or IGN orthophoto — over 500 POI types represented. Switch to 3D view for a full territorial immersion.
   ::
@@ -145,7 +147,8 @@ variant: secondary
   ---
   icon: i-lucide-mouse-pointer-click
   title: Explorer mode
-  image: /images/features/placeholder.svg
+  video: /images/features/explore.webm
+  imagePosition: top right
   ---
   Click directly on any POI visible on the map, without going through the navigation menu. Especially appreciated on interactive kiosks and self-service touchscreens.
   ::
@@ -154,7 +157,8 @@ variant: secondary
   ---
   icon: i-lucide-languages
   title: Multilingual interface
-  image: /images/features/placeholder.svg
+  image: /images/features/multilingual.png
+  imagePosition: top right
   ---
   Interface available in French, English and Spanish, automatically adapting to the visitor's browser language. Ideal for cross-border territories welcoming audiences from multiple countries.
   ::
@@ -163,7 +167,8 @@ variant: secondary
   ---
   icon: i-lucide-shapes
   title: Clusters and polygons
-  image: /images/features/placeholder.svg
+  video: /images/features/clusters.webm
+  imagePosition: top right
   ---
   Markers automatically cluster at certain zoom levels for a readable map, even with many POIs. Geographic areas (municipalities, inter-municipalities) can be displayed as polygons.
   ::
@@ -172,7 +177,8 @@ variant: secondary
   ---
   icon: i-lucide-crop
   title: Territory boundary
-  image: /images/features/placeholder.svg
+  image: /images/features/territory.png
+  imagePosition: top right
   ---
   Define a geographic perimeter to focus the experience on your territory: highlight the zone, grey out the rest, or strictly filter the POIs displayed.
   ::

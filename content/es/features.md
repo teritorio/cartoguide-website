@@ -50,7 +50,7 @@ title: Todo lo que sus usuarios necesitan para buscar, filtrar y moverse
   icon: i-lucide-filter
   title: Filtrado por categoría
   video: /images/features/filters.webm
-  imagePosition: top left
+  imagePosition: top center
   ---
   Filtre los puntos de interés por categoría y subcategoría: alojamientos, restaurantes, actividades, servicios públicos, transporte… Afine su selección con la navegación multinivel y los filtros por valor (p. ej. tipo de cocina, equipamientos disponibles).
   ::
@@ -127,7 +127,8 @@ variant: secondary
   ---
   icon: i-lucide-route
   title: Rutas en bicicleta y senderismo
-  image: /images/features/placeholder.svg
+  video: /images/features/routes.webm
+  imagePosition: top center
   ---
   Muestre itinerarios con sus puntos de paso, desnivel y equipamientos cercanos. Las trazas GPX de Geotrek u otras fuentes se integran de forma nativa.
   ::
@@ -136,7 +137,8 @@ variant: secondary
   ---
   icon: i-lucide-layers
   title: Estilos de mapa y vista 3D
-  image: /images/features/placeholder.svg
+  video: /images/features/map-styles.webm
+  imagePosition: top right
   ---
   Elija entre varios fondos vectoriales MapLibre (turismo, ciudad, alimentación, bicicleta) u ortofoto IGN — más de 500 tipos de POI representados. Cambie a la vista 3D para una inmersión territorial completa.
   ::
@@ -145,7 +147,8 @@ variant: secondary
   ---
   icon: i-lucide-mouse-pointer-click
   title: Modo explorador
-  image: /images/features/placeholder.svg
+  video: /images/features/explore.webm
+  imagePosition: top right
   ---
   Haga clic directamente sobre cualquier POI visible en el mapa, sin pasar por el menú de navegación. Especialmente apreciado en terminales interactivas y pantallas táctiles de libre acceso.
   ::
@@ -154,7 +157,8 @@ variant: secondary
   ---
   icon: i-lucide-languages
   title: Interfaz multilingüe
-  image: /images/features/placeholder.svg
+  image: /images/features/multilingual.png
+  imagePosition: top right
   ---
   Interfaz disponible en francés, inglés y español, con adaptación automática al idioma del navegador. Ideal para territorios transfronterizos que acogen públicos de varios países.
   ::
@@ -163,7 +167,8 @@ variant: secondary
   ---
   icon: i-lucide-shapes
   title: Clústeres y polígonos
-  image: /images/features/placeholder.svg
+  video: /images/features/clusters.webm
+  imagePosition: top right
   ---
   Los marcadores se agrupan automáticamente en clústeres a ciertos niveles de zoom para un mapa legible, incluso con muchos POI. Las zonas geográficas (municipios, mancomunidades) pueden mostrarse como polígonos.
   ::
@@ -172,7 +177,8 @@ variant: secondary
   ---
   icon: i-lucide-crop
   title: Delimitación de territorio
-  image: /images/features/placeholder.svg
+  image: /images/features/territory.png
+  imagePosition: top right
   ---
   Defina un perímetro geográfico para centrar la experiencia en su territorio: resalte la zona, difumine el resto o filtre estrictamente los POI mostrados.
   ::
