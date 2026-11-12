@@ -1,7 +1,7 @@
 <script setup lang="ts">
 import { useEventListener, useIntersectionObserver } from '@vueuse/core'
 
-defineProps<{
+const props = defineProps<{
   icon?: string
   title: string
   image?: string
@@ -16,6 +16,9 @@ const registerFeatureIndex = inject<(() => number) | null>('registerFeatureIndex
 const featureIndex = registerFeatureIndex ? registerFeatureIndex() : 0
 const isReversed = computed(() => featureIndex % 2 === 0)
 
+const itemId = computed(() => toAnchorId(props.title))
+
+const rootEl = ref<HTMLElement | null>(null)
 const videoEl = ref<HTMLVideoElement | null>(null)
 const isPlaying = ref(false)
 
@@ -28,6 +31,12 @@ function togglePlay() {
     videoEl.value.play()
   isPlaying.value = !isPlaying.value
 }
+
+useIntersectionObserver(rootEl, ([entry]) => {
+  if (entry?.isIntersecting && import.meta.client) {
+    history.replaceState(null, '', `#${itemId.value}`)
+  }
+}, { threshold: 0, rootMargin: '-20% 0px -50% 0px' })
 
 useIntersectionObserver(videoEl, ([entry]) => {
   if (entry?.isIntersecting) {
@@ -66,7 +75,7 @@ onUnmounted(() => {
 </script>
 
 <template>
-  <div class="relative overflow-hidden py-10 sm:py-14" :class="isReversed ? 'bg-slate-100' : 'bg-white'">
+  <div :id="itemId" ref="rootEl" class="relative overflow-hidden py-10 sm:py-14 scroll-mt-20" :class="isReversed ? 'bg-slate-100' : 'bg-white'">
     <div v-if="isReversed" class="feature-bg absolute inset-0 pointer-events-none" />
     <div v-if="isReversed" class="feature-dots absolute inset-0 pointer-events-none opacity-[0.25]" />
     <UContainer class="relative">

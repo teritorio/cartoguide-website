@@ -1,15 +1,67 @@
 <script setup lang="ts">
+import { useEventListener } from '@vueuse/core'
+
 const props = defineProps<{
   tabs?: string[]
 }>()
+const HASH_RE = /^#/
+const PANEL_PREFIX_RE = /^panel-/
+
+const route = useRoute()
 
 const activeIndex = ref(0)
 const tabRefs = ref<HTMLButtonElement[]>([])
 
 provide('activeSectionTab', computed(() => props.tabs?.[activeIndex.value] ?? ''))
 
+function indexFromHash(hash: string): number {
+  if (!props.tabs || !hash)
+    return -1
+  const id = hash.replace(HASH_RE, '')
+  return props.tabs.findIndex(tab => toAnchorId(tab) === id)
+}
+
+function tabIndexForElement(el: Element): number {
+  const panel = el.closest('section[role="tabpanel"]')
+  if (!panel || !props.tabs)
+    return -1
+  const panelId = panel.id.replace(PANEL_PREFIX_RE, '')
+  return props.tabs.findIndex(tab => toAnchorId(tab) === panelId)
+}
+
+function activateFromHash(hash: string, scroll = false) {
+  if (!hash)
+    return
+
+  const id = hash.replace(HASH_RE, '')
+  const tabIdx = indexFromHash(hash)
+  if (tabIdx !== -1) {
+    activeIndex.value = tabIdx
+    if (scroll)
+      nextTick(() => document.getElementById(`panel-${id}`)?.scrollIntoView({ behavior: 'smooth' }))
+    return
+  }
+
+  const el = document.getElementById(id)
+  if (!el)
+    return
+  const featureTabIdx = tabIndexForElement(el)
+  if (featureTabIdx === -1)
+    return
+  activeIndex.value = featureTabIdx
+  if (scroll)
+    nextTick(() => el.scrollIntoView({ behavior: 'smooth' }))
+}
+
+onMounted(() => activateFromHash(route.hash, true))
+
+useEventListener('popstate', () => activateFromHash(window.location.hash, true))
+
 function selectTab(index: number) {
   activeIndex.value = index
+  const tab = props.tabs?.[index]
+  if (tab && import.meta.client)
+    history.replaceState(null, '', `#${toAnchorId(tab)}`)
 }
 
 function handleKeydown(event: KeyboardEvent, index: number) {
