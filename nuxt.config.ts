@@ -31,7 +31,7 @@ export default defineNuxtConfig({
     url: 'https://cartoguide.teritorio.xyz',
     name: 'CartoGuide',
     defaultLocale: 'fr',
-    trailingSlash: false,
+    trailingSlash: true,
   },
 
   schemaOrg: {
@@ -61,6 +61,7 @@ export default defineNuxtConfig({
     baseUrl: 'https://cartoguide.teritorio.xyz',
     strategy: 'prefix',
     defaultLocale: 'fr',
+    trailingSlash: true,
     langDir: 'locales',
     locales: [
       { code: 'en', name: 'English', language: 'en-US', file: 'en.ts' },
