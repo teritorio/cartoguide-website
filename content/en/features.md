@@ -1,6 +1,6 @@
 ---
-title: "CartoGuide Features — Isochrone Search, Multi-source Data, Multi-theme Configuration"
-description: "Geographic search engine, filters, list and map view, QR code favorites, embeddable widget, multi-tenant themes, on-demand analytics. Showcase your territorial data."
+title: "Features: geographic search, filters and data sharing"
+description: "Geographic search engine, filters, map view, embeddable widget, multi-tenant themes and on-demand analytics. Showcase your territorial data."
 ---
 
 ::page-header
@@ -277,16 +277,16 @@ description: "CartoGuide integrates natively with the main tourism information a
   ::feature-item
   ---
   icon: i-lucide-building
-  title: Sirtaqui and Apidae
+  title: Tourism Information System
   image: /images/features/placeholder.svg
   ---
-  France's two main regional tourism information systems — listings automatically synchronized from Nouvelle-Aquitaine and Auvergne-Rhône-Alpes.
+  Compatible with Sirtaqui, Apidae, Tourinsoft and any tourism information system with an API or structured export. Accommodation and leisure listings automatically synchronized every evening.
   ::
 
   ::feature-item
   ---
   icon: i-lucide-tent
-  title: Geotrek and Open Agenda
+  title: Third-party integrations
   image: /images/features/placeholder.svg
   ---
   Hiking routes and natural sites (Geotrek) + cultural and sports events (Open Agenda) — automatic daily synchronization.
@@ -299,15 +299,6 @@ description: "CartoGuide integrates natively with the main tourism information a
   image: /images/features/placeholder.svg
   ---
   Bus, tram, metro and train stops displayed near every point of interest to support car-free visitor mobility.
-  ::
-
-  ::feature-item
-  ---
-  icon: i-lucide-globe
-  title: Tourinsoft and other TISes
-  image: /images/features/placeholder.svg
-  ---
-  Compatible with Tourinsoft and any tourism information system with an API or structured export.
   ::
 
   ::feature-item

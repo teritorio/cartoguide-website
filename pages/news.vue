@@ -13,6 +13,7 @@ const { data: newsItems } = await useAsyncData(
 useSeoMeta({
   title: t('news.pageTitle'),
   description: t('news.pageDescription'),
+  twitterTitle: t('news.pageTitle'),
 })
 </script>
 

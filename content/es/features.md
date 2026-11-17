@@ -1,6 +1,6 @@
 ---
-title: "Funcionalidades CartoGuide — Búsqueda isócrona, multifuente, administración multi-tenant"
-description: "Motor de búsqueda geográfica, filtros, vista lista y mapa, favoritos con QR, widget integrable, temas multi-tenant, analítica a la carta. Valorice los datos de su territorio."
+title: "Funcionalidades: búsqueda geográfica, filtros y datos"
+description: "Motor de búsqueda geográfica, filtros, lista y mapa, widget integrable, multi-tenant y analítica. Valorice los datos de su territorio."
 ---
 
 ::page-header
@@ -277,16 +277,16 @@ description: "CartoGuide se integra de forma nativa con los principales sistemas
   ::feature-item
   ---
   icon: i-lucide-building
-  title: Sirtaqui y Apidae
+  title: Sistema de Información Turística
   image: /images/features/placeholder.svg
   ---
-  Los dos principales SIT turísticos de Francia — fichas sincronizadas automáticamente desde Nueva Aquitania y Auvernia-Ródano-Alpes.
+  Compatible con Sirtaqui, Apidae, Tourinsoft y cualquier sistema de información turística que disponga de una API o exportación estructurada. Fichas de alojamiento y ocio sincronizadas automáticamente cada noche.
   ::
 
   ::feature-item
   ---
   icon: i-lucide-tent
-  title: Geotrek y Open Agenda
+  title: Integraciones de terceros
   image: /images/features/placeholder.svg
   ---
   Itinerarios de senderismo y espacios naturales (Geotrek) + eventos culturales y deportivos (Open Agenda) — sincronización automática diaria.
@@ -299,15 +299,6 @@ description: "CartoGuide se integra de forma nativa con los principales sistemas
   image: /images/features/placeholder.svg
   ---
   Paradas de autobús, tranvía, metro y tren mostradas cerca de cada punto de interés para facilitar la movilidad sin coche.
-  ::
-
-  ::feature-item
-  ---
-  icon: i-lucide-globe
-  title: Tourinsoft y otros SIT
-  image: /images/features/placeholder.svg
-  ---
-  Compatible con Tourinsoft y cualquier sistema de información turística que disponga de una API o exportación estructurada.
   ::
 
   ::feature-item

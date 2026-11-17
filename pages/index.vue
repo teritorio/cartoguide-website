@@ -15,6 +15,10 @@ useHead({
     { name: 'description', content: () => page.value?.description },
   ],
 })
+
+useSeoMeta({
+  twitterTitle: () => page.value?.title,
+})
 </script>
 
 <template>

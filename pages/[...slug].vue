@@ -20,25 +20,31 @@ if (!page.value) {
   throw createError({ statusCode: 404, statusMessage: 'Page not found' })
 }
 
+const baseUrl = 'https://cartoguide.teritorio.xyz'
+
+const breadcrumbItems = computed(() => {
+  const items: Array<{ '@type': string, 'position': number, 'name': string, 'item': string }> = [
+    { '@type': 'ListItem', 'position': 1, 'name': 'CartoGuide', 'item': `${baseUrl}/${locale.value}/` },
+  ]
+  if (slug.value.length > 0 && page.value?.title)
+    items.push({ '@type': 'ListItem', 'position': 2, 'name': page.value.title, 'item': `${baseUrl}${path.value}/` })
+  return items
+})
+
 useHead({
   title: () => page.value?.title,
   meta: [
     { name: 'description', content: () => page.value?.description },
   ],
+  script: computed(() => [{
+    type: 'application/ld+json',
+    innerHTML: JSON.stringify({ '@context': 'https://schema.org', '@type': 'BreadcrumbList', 'itemListElement': breadcrumbItems.value }),
+  }]),
 })
 
-useSchemaOrg([
-  defineBreadcrumb({
-    itemListElement: computed(() => {
-      const items: Array<{ name: string, item: string }> = [
-        { name: 'CartoGuide', item: `/${locale.value}` },
-      ]
-      if (slug.value.length > 0 && page.value?.title)
-        items.push({ name: page.value.title, item: path.value })
-      return items
-    }),
-  }),
-])
+useSeoMeta({
+  twitterTitle: () => page.value?.title,
+})
 </script>
 
 <template>

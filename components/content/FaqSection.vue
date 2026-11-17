@@ -9,16 +9,20 @@ const accordionItems = computed(() =>
   (props.items ?? []).map(item => ({ label: item.question, content: item.answer })),
 )
 
-useSchemaOrg([
-  defineWebPage({
-    '@type': ['WebPage', 'FAQPage'],
-    'mainEntity': (props.items ?? []).map(item => ({
-      '@type': 'Question',
-      'name': item.question,
-      'acceptedAnswer': { '@type': 'Answer', 'text': item.answer },
-    })),
-  }),
-])
+useHead(() => ({
+  script: [{
+    type: 'application/ld+json',
+    innerHTML: JSON.stringify({
+      '@context': 'https://schema.org',
+      '@type': 'FAQPage',
+      'mainEntity': (props.items ?? []).map(item => ({
+        '@type': 'Question',
+        'name': item.question,
+        'acceptedAnswer': { '@type': 'Answer', 'text': item.answer },
+      })),
+    }),
+  }],
+}))
 </script>
 
 <template>

@@ -1,6 +1,6 @@
 ---
-title: "Fonctionnalités CartoGuide — Recherche isochrone, multisources, administration multi-tenant"
-description: "Moteur de recherche géographique, filtres, vue liste et carte, favoris QR code, widget intégrable, thèmes multi-tenant, analytics à la demande. Valorisez les données de votre territoire."
+title: "Fonctionnalités : recherche géographique et filtres"
+description: "Moteur de recherche géographique, filtres, vue liste et carte, widget intégrable, multi-tenant et analytics. Valorisez les données de votre territoire."
 ---
 
 ::page-header
@@ -277,16 +277,16 @@ description: "CartoGuide s'intègre nativement avec les principaux systèmes d'i
   ::feature-item
   ---
   icon: i-lucide-building
-  title: Sirtaqui et Apidae
+  title: Système d'Information Touristique
   image: /images/features/placeholder.svg
   ---
-  Les deux principaux SIT touristiques en France — fiches hébergements et loisirs synchronisées automatiquement depuis Nouvelle-Aquitaine et Auvergne-Rhône-Alpes.
+  Compatible avec Sirtaqui, Apidae, Tourinsoft et tout système d'information touristique disposant d'une API ou d'un export structuré. Fiches hébergements et loisirs synchronisées automatiquement chaque soir.
   ::
 
   ::feature-item
   ---
   icon: i-lucide-tent
-  title: Geotrek et Open Agenda
+  title: Intégrations tierces
   image: /images/features/placeholder.svg
   ---
   Itinéraires de randonnée et sites naturels (Geotrek) + événements culturels et sportifs (Open Agenda) — synchronisation quotidienne automatique.
@@ -299,15 +299,6 @@ description: "CartoGuide s'intègre nativement avec les principaux systèmes d'i
   image: /images/features/placeholder.svg
   ---
   Arrêts de bus, tramway, métro et train affichés à proximité de chaque point d'intérêt pour faciliter la mobilité sans voiture.
-  ::
-
-  ::feature-item
-  ---
-  icon: i-lucide-globe
-  title: Tourinsoft et autres SIT
-  image: /images/features/placeholder.svg
-  ---
-  Compatible avec Tourinsoft et tout système d'information touristique disposant d'une API ou d'un export structuré.
   ::
 
   ::feature-item

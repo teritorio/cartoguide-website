@@ -16,25 +16,39 @@ useHead({
   link: [
     { rel: 'manifest', href: () => `/site.${locale.value}.webmanifest` },
   ],
+  script: [{
+    type: 'application/ld+json',
+    innerHTML: JSON.stringify({
+      '@context': 'https://schema.org',
+      '@graph': [
+        {
+          '@type': 'Organization',
+          'name': 'Teritorio',
+          'url': 'https://www.teritorio.fr',
+          'logo': 'https://www.teritorio.fr/wp-content/themes/teritorio/assets/images/favicon/favicon-194x194.png',
+          'sameAs': ['https://github.com/teritorio'],
+        },
+        {
+          '@type': 'SoftwareApplication',
+          'name': 'CartoGuide',
+          'operatingSystem': 'Web',
+          'applicationCategory': 'GISApplication',
+          'offers': {
+            '@type': 'Offer',
+            'price': 0,
+            'priceCurrency': 'EUR',
+          },
+          'license': 'https://www.gnu.org/licenses/agpl-3.0.html',
+          'author': {
+            '@type': 'Organization',
+            'name': 'Teritorio',
+            'url': 'https://www.teritorio.fr',
+          },
+        },
+      ],
+    }),
+  }],
 })
-
-useSchemaOrg([{
-  '@type': 'SoftwareApplication',
-  'name': 'CartoGuide',
-  'operatingSystem': 'Web',
-  'applicationCategory': 'GISApplication',
-  'offers': {
-    '@type': 'Offer',
-    'price': 0,
-    'priceCurrency': 'EUR',
-  },
-  'license': 'https://opensource.org/licenses/MIT',
-  'author': {
-    '@type': 'Organization',
-    'name': 'Teritorio',
-    'url': 'https://www.teritorio.fr',
-  },
-}])
 </script>
 
 <template>

@@ -34,15 +34,7 @@ export default defineNuxtConfig({
     trailingSlash: true,
   },
 
-  schemaOrg: {
-    identity: {
-      type: 'Organization',
-      name: 'Teritorio',
-      url: 'https://www.teritorio.fr',
-      logo: 'https://www.teritorio.fr/wp-content/themes/teritorio/assets/images/favicon/favicon-194x194.png',
-      sameAs: ['https://github.com/teritorio'],
-    },
-  },
+  schemaOrg: false,
 
   sitemap: {
     autoLastmod: true,

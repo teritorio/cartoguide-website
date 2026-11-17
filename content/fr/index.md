@@ -1,5 +1,5 @@
 ---
-title: "CartoGuide — Rassemblez vos données. Diffusez votre vision du territoire."
+title: "Rassemblez vos données. Valorisez votre territoire."
 description: "Permettez à votre public de rechercher, explorer, filtrer et découvrir votre territoire grâce à CartoGuide, logiciel libre de cartographie territoriale."
 ---
 

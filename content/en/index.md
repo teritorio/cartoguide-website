@@ -1,5 +1,5 @@
 ---
-title: "CartoGuide — Gather your data. Share your vision of the territory."
+title: "Gather your data. Share your vision of the territory."
 description: "Let your audience search, explore, filter and discover your territory with CartoGuide, open source territorial mapping software."
 ---
 
