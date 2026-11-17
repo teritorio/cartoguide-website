@@ -14,6 +14,7 @@ useSeoMeta({
   title: t('news.pageTitle'),
   description: t('news.pageDescription'),
   twitterTitle: t('news.pageTitle'),
+  twitterDescription: t('news.pageDescription'),
 })
 </script>
 

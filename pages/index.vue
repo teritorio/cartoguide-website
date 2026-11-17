@@ -18,6 +18,7 @@ useHead({
 
 useSeoMeta({
   twitterTitle: () => page.value?.title,
+  twitterDescription: () => page.value?.description,
 })
 </script>
 

@@ -9,6 +9,7 @@ const uiLocale = computed(() => uiLocales[locale.value] || en)
 
 useSeoMeta({
   description: () => t('seo.description'),
+  twitterDescription: () => t('seo.description'),
   ogImageAlt: () => t('seo.ogImageAlt'),
 })
 
