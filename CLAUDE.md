@@ -46,12 +46,3 @@ CartoGuide Website — marketing/presentational site for CartoGuide, an open-sou
 ## Tests
 
 - **Keep tests in sync with the codebase.** Every time an issue is resolved, verify that existing tests still match the code and update or remove tests that no longer apply.
-
-## Issues
-
-- **Do not create duplicate issues.** Before creating an issue, check if one already exists for the task.
-
-## Git Commits
-
-- Never include "Co-Authored-By: Claude" or any mention of Claude AI in commit messages.
-- All commits must be authored by the current git user.
