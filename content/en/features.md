@@ -48,8 +48,9 @@ title: Everything your users need to find, filter and get around
   ::feature-item
   ---
   icon: i-lucide-filter
-  title: Category filtering
+  title: Category display
   video: /images/features/filters.webm
+  imagePosition: top left
   imagePosition: top left
   ---
   Filter points of interest by category and sub-category: accommodation, restaurants, activities, public services, transport… Refine your selection with multi-level navigation and value-based filters (e.g. cuisine type, available facilities).

@@ -48,8 +48,9 @@ title: Tout ce dont vos usagers ont besoin pour trouver, filtrer et se déplacer
   ::feature-item
   ---
   icon: i-lucide-filter
-  title: Filtrage par catégorie
+  title: Affichage par catégorie
   video: /images/features/filters.webm
+  imagePosition: top left
   imagePosition: top left
   ---
   Filtrez les points d'intérêt par catégorie et sous-catégorie : hébergements, restaurants, activités, services publics, transports… Affinez votre sélection grâce à la navigation multi-niveaux et aux filtres par valeur (ex : type de cuisine, équipements disponibles).
