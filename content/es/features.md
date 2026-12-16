@@ -50,7 +50,7 @@ title: Todo lo que sus usuarios necesitan para buscar, filtrar y moverse
   icon: i-lucide-filter
   title: Filtrado por categoría
   video: /images/features/filters.webm
-  imagePosition: top center
+  imagePosition: top left
   ---
   Filtre los puntos de interés por categoría y subcategoría: alojamientos, restaurantes, actividades, servicios públicos, transporte… Afine su selección con la navegación multinivel y los filtros por valor (p. ej. tipo de cocina, equipamientos disponibles).
   ::
@@ -59,7 +59,8 @@ title: Todo lo que sus usuarios necesitan para buscar, filtrar y moverse
   ---
   icon: i-lucide-database
   title: Datos multifuente conectados
-  image: /images/features/placeholder.svg
+  image: /images/features/multisource-api.svg
+  imagePosition: top left
   ---
   Agregue [OpenStreetMap](https://www.openstreetmap.org), [Apidae](https://www.apidae-tourisme.com), [Tourinsoft](https://www.tourinsoft.com), [Geotrek](https://geotrek.fr), [Open Agenda](https://openagenda.com), [GTFS](https://gtfs.org) y sus datos propietarios ([Elasa](https://github.com/teritorio/elasa)) en un único mapa. Un [ETL](https://github.com/teritorio/elasa-datasources) sincroniza automáticamente todas las fuentes cada noche.
   ::
