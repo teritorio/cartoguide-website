@@ -1,0 +1,99 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 540" width="920" height="540">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#f0f9ff"/>
+      <stop offset="100%" stop-color="#bae6fd"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Background -->
+  <rect width="920" height="540" fill="url(#bg)"/>
+
+  <!-- Subtle map grid -->
+  <g stroke="#bfdbfe" stroke-width="1">
+    <line x1="0"   y1="180" x2="920" y2="180"/>
+    <line x1="0"   y1="360" x2="920" y2="360"/>
+    <line x1="307" y1="0"   x2="307" y2="540"/>
+    <line x1="613" y1="0"   x2="613" y2="540"/>
+  </g>
+
+  <!-- Ghost roads -->
+  <path d="M 0,430 Q 200,400 430,440 T 920,415" fill="none" stroke="#bfdbfe" stroke-width="7"  stroke-linecap="round"/>
+  <path d="M 920,170 Q 680,210 460,190 T 0,210"  fill="none" stroke="#bfdbfe" stroke-width="4"  stroke-linecap="round"/>
+  <path d="M 150,0 Q 180,250 160,540"             fill="none" stroke="#bfdbfe" stroke-width="4"  stroke-linecap="round"/>
+  <path d="M 760,0 Q 790,250 770,540"             fill="none" stroke="#bfdbfe" stroke-width="4"  stroke-linecap="round"/>
+
+  <!-- Ghost POI markers (background context) -->
+  <circle cx="185" cy="295" r="10" fill="#93c5fd" opacity="0.5"/>
+  <polygon points="179,303 191,303 185,315" fill="#93c5fd" opacity="0.5"/>
+  <circle cx="745" cy="195" r="8" fill="#93c5fd" opacity="0.4"/>
+  <polygon points="740,201 750,201 745,211" fill="#93c5fd" opacity="0.4"/>
+  <circle cx="130" cy="175" r="6" fill="#93c5fd" opacity="0.3"/>
+  <circle cx="800" cy="380" r="6" fill="#93c5fd" opacity="0.3"/>
+
+  <!-- Card shadow -->
+  <rect x="265" y="127" width="400" height="296" fill="#0ea5e9" rx="18" opacity="0.08"/>
+
+  <!-- Card -->
+  <rect x="260" y="120" width="400" height="296" fill="#ffffff" rx="16"/>
+
+  <!-- ── CARD CONTENT ───────────────────────────────────────────────── -->
+
+  <!-- Location pin icon -->
+  <!-- Circle -->
+  <circle cx="291" cy="162" r="16" fill="#0ea5e9"/>
+  <!-- Teardrop bottom -->
+  <polygon points="284,175 298,175 291,190" fill="#0ea5e9"/>
+  <!-- Inner dot -->
+  <circle cx="291" cy="160" r="5.5" fill="white"/>
+
+  <!-- POI name -->
+  <text x="317" y="157" font-family="system-ui,-apple-system,BlinkMacSystemFont,sans-serif" font-size="15" fill="#0f172a" font-weight="600">Hôtel de Ville de Bordeaux</text>
+  <!-- Category -->
+  <text x="317" y="175" font-family="system-ui,-apple-system,BlinkMacSystemFont,sans-serif" font-size="12" fill="#64748b">Mairies · Bordeaux</text>
+  <!-- Address -->
+  <text x="317" y="193" font-family="system-ui,-apple-system,BlinkMacSystemFont,sans-serif" font-size="12" fill="#475569">Place Pey Berland, 33000 Bordeaux</text>
+
+  <!-- Open status -->
+  <circle cx="318" cy="210" r="4" fill="#22c55e"/>
+  <text x="329" y="214" font-family="system-ui,-apple-system,BlinkMacSystemFont,sans-serif" font-size="12" fill="#16a34a">Ouvert</text>
+  <text x="376" y="214" font-family="system-ui,-apple-system,BlinkMacSystemFont,sans-serif" font-size="12" fill="#94a3b8"> · Ferme à 17h30</text>
+
+  <!-- Distance chip -->
+  <rect x="317" y="225" width="90" height="20" fill="#f0f9ff" rx="10"/>
+  <text x="362" y="239" font-family="system-ui,-apple-system,BlinkMacSystemFont,sans-serif" font-size="11" fill="#0369a1" text-anchor="middle">1,2 km · 15 min</text>
+
+  <!-- Divider -->
+  <line x1="284" y1="257" x2="636" y2="257" stroke="#e2e8f0" stroke-width="1"/>
+
+  <!-- Section label -->
+  <text x="460" y="278" font-family="system-ui,-apple-system,BlinkMacSystemFont,sans-serif" font-size="11.5" fill="#94a3b8" text-anchor="middle" font-weight="500" letter-spacing="0.5">CALCULER MON ITINÉRAIRE</text>
+
+  <!-- ── Google Maps button ──────────────────────────────────── -->
+  <rect x="284" y="291" width="184" height="52" fill="#4285F4" rx="12"/>
+  <!-- Pin icon -->
+  <circle cx="307" cy="311" r="7" fill="white"/>
+  <polygon points="303,316 311,316 307,324" fill="white"/>
+  <circle cx="307" cy="310" r="2.5" fill="#4285F4"/>
+  <!-- Label -->
+  <text x="321" y="310" font-family="system-ui,-apple-system,BlinkMacSystemFont,sans-serif" font-size="13.5" fill="white" font-weight="700">Google Maps</text>
+  <text x="321" y="328" font-family="system-ui,-apple-system,BlinkMacSystemFont,sans-serif" font-size="10.5" fill="rgba(255,255,255,0.75)">Ouvrir l'application ↗</text>
+
+  <!-- ── Géovélo button ─────────────────────────────────────── -->
+  <rect x="476" y="291" width="184" height="52" fill="#00A550" rx="12"/>
+  <!-- Bike icon: two wheels + frame -->
+  <circle cx="494" cy="317" r="7"   fill="none" stroke="white" stroke-width="2"/>
+  <circle cx="512" cy="317" r="7"   fill="none" stroke="white" stroke-width="2"/>
+  <!-- Frame lines -->
+  <polyline points="494,310 499,305 503,317 503,305 512,305" fill="none" stroke="white" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round"/>
+  <!-- Handlebar -->
+  <line x1="503" y1="305" x2="503" y2="300" stroke="white" stroke-width="1.8" stroke-linecap="round"/>
+  <line x1="500" y1="300" x2="506" y2="300" stroke="white" stroke-width="1.8" stroke-linecap="round"/>
+  <!-- Label -->
+  <text x="526" y="310" font-family="system-ui,-apple-system,BlinkMacSystemFont,sans-serif" font-size="13.5" fill="white" font-weight="700">Géovélo</text>
+  <text x="526" y="328" font-family="system-ui,-apple-system,BlinkMacSystemFont,sans-serif" font-size="10.5" fill="rgba(255,255,255,0.75)">Ouvrir l'application ↗</text>
+
+  <!-- Transport modes hint -->
+  <text x="460" y="368" font-family="system-ui,-apple-system,BlinkMacSystemFont,sans-serif" font-size="11" fill="#cbd5e1" text-anchor="middle">En voiture · À pied · À vélo</text>
+
+</svg>
