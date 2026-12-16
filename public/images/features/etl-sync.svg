@@ -1,0 +1,262 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 540" width="920" height="540">
+  <defs>
+    <!-- Arrow marker — inherits stroke colour via context-stroke -->
+    <marker id="arr" viewBox="0 0 10 10" refX="9" refY="5"
+            markerWidth="5" markerHeight="5" orient="auto">
+      <path d="M0,0 L10,5 L0,10 Z" fill="context-stroke"/>
+    </marker>
+    <!-- White arrow for dedup → output -->
+    <marker id="arr-w" viewBox="0 0 10 10" refX="9" refY="5"
+            markerWidth="5" markerHeight="5" orient="auto">
+      <path d="M0,0 L10,5 L0,10 Z" fill="#e2e8f0"/>
+    </marker>
+    <!-- Subtle glow for key nodes -->
+    <filter id="glow" x="-30%" y="-30%" width="160%" height="160%">
+      <feGaussianBlur in="SourceGraphic" stdDeviation="4" result="b"/>
+      <feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+  </defs>
+
+  <!-- ═══════════════════════════════════════════════════════════════════
+       BACKGROUND
+  ═══════════════════════════════════════════════════════════════════════ -->
+  <rect width="920" height="540" fill="#0d1117"/>
+  <!-- Subtle dot grid -->
+  <g fill="#161c24">
+    <rect x="200" y="0"  width="1" height="540"/>
+    <rect x="338" y="0"  width="1" height="540"/>
+    <rect x="542" y="0"  width="1" height="540"/>
+    <rect x="600" y="0"  width="1" height="540"/>
+    <rect x="0"   y="70" width="920" height="1"/>
+    <rect x="0"   y="190" width="920" height="1"/>
+    <rect x="0"   y="370" width="920" height="1"/>
+  </g>
+
+  <!-- ═══════════════════════════════════════════════════════════════════
+       OSM TOP BAND  — fond de carte + données POI + référence dédup
+  ═══════════════════════════════════════════════════════════════════════ -->
+  <rect x="0" y="0" width="920" height="70" fill="#071a0b"/>
+  <line x1="0" y1="70" x2="920" y2="70" stroke="#1a4020" stroke-width="1.5"/>
+
+  <!-- OSM badge -->
+  <circle cx="50" cy="35" r="23" fill="#14532d" stroke="#4ade80" stroke-width="1.5" filter="url(#glow)"/>
+  <text x="50" y="40" text-anchor="middle"
+        font-family="system-ui,-apple-system,sans-serif" font-size="12"
+        fill="#4ade80" font-weight="700">OSM</text>
+
+  <!-- OSM labels -->
+  <text x="88" y="27" font-family="system-ui,-apple-system,sans-serif"
+        font-size="14" fill="#86efac" font-weight="700">OpenStreetMap</text>
+  <text x="88" y="48" font-family="system-ui,-apple-system,sans-serif"
+        font-size="11" fill="#4ade80">Fond de carte · Données POI · Référence de dédoublonnage</text>
+
+  <!-- Role badges -->
+  <rect x="358" y="14" width="108" height="20" rx="4" fill="#14532d"/>
+  <text x="412" y="27" text-anchor="middle" font-family="system-ui,-apple-system,sans-serif"
+        font-size="10" fill="#86efac">tuiles cartographiques</text>
+  <rect x="474" y="14" width="88" height="20" rx="4" fill="#1e3a60"/>
+  <text x="518" y="27" text-anchor="middle" font-family="system-ui,-apple-system,sans-serif"
+        font-size="10" fill="#93c5fd">données POI</text>
+
+  <!-- Arrow: OSM → données POI into dedup (dashed, green, vertical) -->
+  <line x1="440" y1="70" x2="440" y2="186"
+        stroke="#4ade80" stroke-width="1.5" stroke-dasharray="5,3"
+        marker-end="url(#arr)"/>
+  <text x="448" y="132" font-family="system-ui,-apple-system,sans-serif"
+        font-size="9" fill="#4ade80">données POI</text>
+
+  <!-- Arrow: OSM → fond de carte into output box top (solid, teal, vertical) -->
+  <line x1="748" y1="70" x2="748" y2="98"
+        stroke="#2dd4bf" stroke-width="1.5" marker-end="url(#arr)"/>
+
+  <!-- ═══════════════════════════════════════════════════════════════════
+       SOURCES — left column
+  ═══════════════════════════════════════════════════════════════════════ -->
+
+  <!-- Apidae: cy=117 -->
+  <rect x="20" y="98" width="170" height="38" rx="19"
+        fill="#431407" stroke="#fb923c" stroke-width="1.5"/>
+  <text x="105" y="122" text-anchor="middle"
+        font-family="system-ui,-apple-system,sans-serif"
+        font-size="13" fill="#fb923c" font-weight="600">Apidae</text>
+  <path d="M190,117 C258,117 298,208 338,214"
+        fill="none" stroke="#fb923c" stroke-width="1.5" marker-end="url(#arr)"/>
+
+  <!-- Tourinsoft: cy=186 -->
+  <rect x="20" y="167" width="170" height="38" rx="19"
+        fill="#2e1065" stroke="#c084fc" stroke-width="1.5"/>
+  <text x="105" y="191" text-anchor="middle"
+        font-family="system-ui,-apple-system,sans-serif"
+        font-size="13" fill="#c084fc" font-weight="600">Tourinsoft</text>
+  <path d="M190,186 C258,186 300,232 338,236"
+        fill="none" stroke="#c084fc" stroke-width="1.5" marker-end="url(#arr)"/>
+
+  <!-- Geotrek: cy=255 -->
+  <rect x="20" y="236" width="170" height="38" rx="19"
+        fill="#022c22" stroke="#34d399" stroke-width="1.5"/>
+  <text x="105" y="260" text-anchor="middle"
+        font-family="system-ui,-apple-system,sans-serif"
+        font-size="13" fill="#34d399" font-weight="600">Geotrek</text>
+  <path d="M190,255 C262,255 308,258 338,258"
+        fill="none" stroke="#34d399" stroke-width="1.5" marker-end="url(#arr)"/>
+
+  <!-- Open Agenda: cy=324 -->
+  <rect x="20" y="305" width="170" height="38" rx="19"
+        fill="#450a0a" stroke="#f87171" stroke-width="1.5"/>
+  <text x="105" y="329" text-anchor="middle"
+        font-family="system-ui,-apple-system,sans-serif"
+        font-size="13" fill="#f87171" font-weight="600">Open Agenda</text>
+  <path d="M190,324 C258,324 300,282 338,280"
+        fill="none" stroke="#f87171" stroke-width="1.5" marker-end="url(#arr)"/>
+
+  <!-- Elasa (propriétaire): cy=393 -->
+  <rect x="20" y="374" width="170" height="38" rx="19"
+        fill="#082045" stroke="#60a5fa" stroke-width="1.5"/>
+  <text x="105" y="398" text-anchor="middle"
+        font-family="system-ui,-apple-system,sans-serif"
+        font-size="13" fill="#60a5fa" font-weight="600">Elasa</text>
+  <path d="M190,393 C256,393 294,304 338,302"
+        fill="none" stroke="#60a5fa" stroke-width="1.5" marker-end="url(#arr)"/>
+
+  <!-- ═══════════════════════════════════════════════════════════════════
+       DEDUP NODE — collecte & dédoublonnage
+  ═══════════════════════════════════════════════════════════════════════ -->
+  <rect x="338" y="190" width="204" height="180" rx="12"
+        fill="#0d1527" stroke="#6366f1" stroke-width="1.5" filter="url(#glow)"/>
+
+  <!-- Title -->
+  <text x="440" y="214" text-anchor="middle"
+        font-family="system-ui,-apple-system,sans-serif"
+        font-size="9.5" fill="#818cf8" font-weight="700" letter-spacing="0.6">COLLECTE &amp; DÉDOUBLONNAGE</text>
+
+  <!-- Venn: left circle = OSM data -->
+  <circle cx="393" cy="295" r="47"
+          fill="#14532d" fill-opacity="0.38" stroke="#4ade80" stroke-width="1.5"/>
+  <!-- Venn: right circle = other sources -->
+  <circle cx="463" cy="295" r="47"
+          fill="#312e81" fill-opacity="0.38" stroke="#818cf8" stroke-width="1.5"/>
+
+  <!-- Left circle label -->
+  <text x="378" y="288" text-anchor="middle"
+        font-family="system-ui,-apple-system,sans-serif" font-size="9" fill="#86efac">OSM</text>
+  <text x="378" y="300" text-anchor="middle"
+        font-family="system-ui,-apple-system,sans-serif" font-size="8" fill="#4ade80">prioritaire</text>
+
+  <!-- Right circle label -->
+  <text x="484" y="288" text-anchor="middle"
+        font-family="system-ui,-apple-system,sans-serif" font-size="8" fill="#a5b4fc">autres</text>
+  <text x="484" y="300" text-anchor="middle"
+        font-family="system-ui,-apple-system,sans-serif" font-size="8" fill="#a5b4fc">sources</text>
+
+  <!-- Overlap label -->
+  <text x="429" y="289" text-anchor="middle"
+        font-family="system-ui,-apple-system,sans-serif" font-size="8" fill="#fbbf24">doublons</text>
+  <text x="429" y="302" text-anchor="middle"
+        font-family="system-ui,-apple-system,sans-serif" font-size="9"
+        fill="#fde68a" font-weight="700">→ 1 POI</text>
+
+  <!-- Bottom tag -->
+  <rect x="378" y="348" width="124" height="16" rx="4" fill="#1e1b4b"/>
+  <text x="440" y="360" text-anchor="middle"
+        font-family="system-ui,-apple-system,sans-serif"
+        font-size="9" fill="#6366f1">nightly ETL · ~22h</text>
+
+  <!-- ═══════════════════════════════════════════════════════════════════
+       DEDUP → OUTPUT ARROW
+  ═══════════════════════════════════════════════════════════════════════ -->
+  <line x1="542" y1="280" x2="596" y2="280"
+        stroke="#e2e8f0" stroke-width="2" marker-end="url(#arr-w)"/>
+
+  <!-- ═══════════════════════════════════════════════════════════════════
+       OUTPUT BOX — CartoGuide map
+  ═══════════════════════════════════════════════════════════════════════ -->
+  <rect x="600" y="100" width="296" height="368" rx="12"
+        fill="#0a1420" stroke="#0ea5e9" stroke-width="1.5"/>
+
+  <!-- ── Fond de carte band (OSM tiles) ── -->
+  <rect x="601" y="101" width="294" height="46" rx="11"
+        fill="#082a10"/>
+  <!-- Tile grid lines -->
+  <g stroke="#0d3a18" stroke-width="1">
+    <line x1="668" y1="101" x2="668" y2="147"/>
+    <line x1="736" y1="101" x2="736" y2="147"/>
+    <line x1="804" y1="101" x2="804" y2="147"/>
+    <line x1="601" y1="124" x2="895" y2="124"/>
+  </g>
+  <text x="748" y="127" text-anchor="middle"
+        font-family="system-ui,-apple-system,sans-serif"
+        font-size="11" fill="#86efac" font-weight="600">Fond de carte OSM</text>
+
+  <!-- ── Map area ── -->
+  <rect x="601" y="147" width="294" height="224" fill="#0a180a"/>
+  <!-- Terrain patches -->
+  <rect x="618" y="157" width="95"  height="80"  rx="8" fill="#112211"/>
+  <rect x="750" y="165" width="130" height="95"  rx="8" fill="#112211"/>
+  <rect x="610" y="263" width="105" height="72"  rx="8" fill="#112211"/>
+  <rect x="740" y="300" width="148" height="70"  rx="8" fill="#112211"/>
+  <!-- Water area -->
+  <rect x="601" y="147" width="38"  height="224" fill="#08182a"/>
+  <!-- Roads -->
+  <line x1="639" y1="213" x2="895" y2="219" stroke="#182a18" stroke-width="6"/>
+  <line x1="724" y1="147" x2="742" y2="371" stroke="#182a18" stroke-width="4"/>
+  <!-- Road centre lines -->
+  <line x1="639" y1="213" x2="895" y2="219" stroke="#2a4a2a" stroke-width="1" stroke-dasharray="8,6"/>
+  <!-- POI markers — coloured pins from each source -->
+  <!-- OSM: green -->
+  <circle cx="678" cy="183" r="6"  fill="#4ade80"/>
+  <polygon points="674,188 682,188 678,198" fill="#4ade80"/>
+  <!-- Apidae: orange -->
+  <circle cx="800" cy="197" r="6"  fill="#fb923c"/>
+  <polygon points="796,202 804,202 800,212" fill="#fb923c"/>
+  <!-- Tourinsoft: purple -->
+  <circle cx="855" cy="176" r="6"  fill="#c084fc"/>
+  <polygon points="851,181 859,181 855,191" fill="#c084fc"/>
+  <!-- Geotrek: emerald -->
+  <circle cx="720" cy="276" r="6"  fill="#34d399"/>
+  <polygon points="716,281 724,281 720,291" fill="#34d399"/>
+  <!-- Open Agenda: red -->
+  <circle cx="845" cy="295" r="6"  fill="#f87171"/>
+  <polygon points="841,300 849,300 845,310" fill="#f87171"/>
+  <!-- Elasa: blue -->
+  <circle cx="665" cy="308" r="6"  fill="#60a5fa"/>
+  <polygon points="661,313 669,313 665,323" fill="#60a5fa"/>
+  <!-- Duplicate strikethrough hint (orange dot with line through it, near OSM pin) -->
+  <circle cx="680" cy="183" r="6"  fill="#fb923c" opacity="0.3"/>
+  <line x1="674" y1="177" x2="686" y2="189" stroke="#fbbf24" stroke-width="1.5" opacity="0.6"/>
+  <line x1="686" y1="177" x2="674" y2="189" stroke="#fbbf24" stroke-width="1.5" opacity="0.6"/>
+
+  <!-- ── POI unified band ── -->
+  <line x1="601" y1="371" x2="895" y2="371" stroke="#1a2a3a" stroke-width="1"/>
+  <!-- Coloured dots row -->
+  <circle cx="680" cy="389" r="5" fill="#4ade80"/>
+  <circle cx="696" cy="389" r="5" fill="#fb923c"/>
+  <circle cx="712" cy="389" r="5" fill="#c084fc"/>
+  <circle cx="728" cy="389" r="5" fill="#34d399"/>
+  <circle cx="744" cy="389" r="5" fill="#f87171"/>
+  <circle cx="760" cy="389" r="5" fill="#60a5fa"/>
+  <text x="748" y="416" text-anchor="middle"
+        font-family="system-ui,-apple-system,sans-serif"
+        font-size="11" fill="#94a3b8">POI unifiés (dédoublonnés)</text>
+  <text x="748" y="440" text-anchor="middle"
+        font-family="system-ui,-apple-system,sans-serif"
+        font-size="14" fill="#0ea5e9" font-weight="700">CartoGuide</text>
+  <text x="748" y="460" text-anchor="middle"
+        font-family="system-ui,-apple-system,sans-serif"
+        font-size="9" fill="#334155">mis à jour chaque soir</text>
+
+  <!-- ═══════════════════════════════════════════════════════════════════
+       BOTTOM ANNOTATION
+  ═══════════════════════════════════════════════════════════════════════ -->
+  <line x1="20" y1="478" x2="900" y2="478" stroke="#161c26" stroke-width="1"/>
+  <text x="460" y="496" text-anchor="middle"
+        font-family="system-ui,-apple-system,sans-serif"
+        font-size="10" fill="#374151">
+    Données sous contrôle éditorial · Synchronisation automatique · Dédoublonnage OSM-prioritaire
+  </text>
+  <text x="460" y="514" text-anchor="middle"
+        font-family="system-ui,-apple-system,sans-serif"
+        font-size="10" fill="#1f2937">
+    OSM · Apidae · Tourinsoft · Geotrek · Open Agenda · GTFS · Elasa
+  </text>
+
+</svg>

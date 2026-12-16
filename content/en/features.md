@@ -199,7 +199,8 @@ variant: secondary
   ---
   icon: i-lucide-refresh-cw
   title: Automatic data synchronization
-  image: /images/features/placeholder.svg
+  image: /images/features/etl-sync.svg
+  imagePosition: top left
   ---
   A robust ETL updates data from all your connected sources every evening. No more double entry or stale information.
   ::

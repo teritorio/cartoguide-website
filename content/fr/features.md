@@ -199,7 +199,8 @@ variant: secondary
   ---
   icon: i-lucide-refresh-cw
   title: Synchronisation automatique des données
-  image: /images/features/placeholder.svg
+  image: /images/features/etl-sync.svg
+  imagePosition: top left
   ---
   Un ETL robuste met à jour les données depuis toutes vos sources connectées chaque soir. Fini la double saisie et les informations obsolètes.
   ::
