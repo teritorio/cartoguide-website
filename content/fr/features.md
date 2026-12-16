@@ -99,6 +99,15 @@ title: Tout ce dont vos usagers ont besoin pour trouver, filtrer et se déplacer
 
   ::feature-item
   ---
+  icon: i-lucide-navigation
+  title: Itinéraire vers un point d'intérêt
+  image: /images/features/placeholder.svg
+  ---
+  Depuis la fiche de n'importe quel point d'intérêt, lancez la navigation directement dans [Google Maps](https://maps.google.com) ou [Géovélo](https://geovelo.app). L'application s'ouvre avec la destination préremplie — idéal depuis un smartphone en déplacement.
+  ::
+
+  ::feature-item
+  ---
   icon: i-lucide-code
   title: Widget et API ouverte
   image: /images/features/placeholder.svg

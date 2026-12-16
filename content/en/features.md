@@ -99,6 +99,15 @@ title: Everything your users need to find, filter and get around
 
   ::feature-item
   ---
+  icon: i-lucide-navigation
+  title: Directions to a point of interest
+  image: /images/features/placeholder.svg
+  ---
+  From any point of interest, launch turn-by-turn navigation directly in [Google Maps](https://maps.google.com) or [Géovélo](https://geovelo.app). The app opens with the destination pre-filled — perfect on a smartphone while on the go.
+  ::
+
+  ::feature-item
+  ---
   icon: i-lucide-code
   title: Widget and open API
   image: /images/features/placeholder.svg
