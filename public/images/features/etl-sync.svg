@@ -70,62 +70,15 @@
         stroke="#2dd4bf" stroke-width="1.5" marker-end="url(#arr)"/>
 
   <!-- ═══════════════════════════════════════════════════════════════════
-       SOURCES — left column  (6 sources, 70 px pitch, start y=110)
+       SOURCE — generic entry
   ═══════════════════════════════════════════════════════════════════════ -->
-
-  <!-- Apidae: cy=129 -->
-  <rect x="20" y="110" width="170" height="38" rx="19"
-        fill="#431407" stroke="#fb923c" stroke-width="1.5"/>
-  <text x="105" y="134" text-anchor="middle"
+  <rect x="20" y="291" width="170" height="38" rx="19"
+        fill="#0f172a" stroke="#64748b" stroke-width="1.5"/>
+  <text x="105" y="315" text-anchor="middle"
         font-family="system-ui,-apple-system,sans-serif"
-        font-size="13" fill="#fb923c" font-weight="600">Apidae</text>
-  <path d="M190,129 C260,129 300,228 338,230"
-        fill="none" stroke="#fb923c" stroke-width="1.5" marker-end="url(#arr)"/>
-
-  <!-- Tourinsoft: cy=199 -->
-  <rect x="20" y="180" width="170" height="38" rx="19"
-        fill="#2e1065" stroke="#c084fc" stroke-width="1.5"/>
-  <text x="105" y="204" text-anchor="middle"
-        font-family="system-ui,-apple-system,sans-serif"
-        font-size="13" fill="#c084fc" font-weight="600">Tourinsoft</text>
-  <path d="M190,199 C260,199 303,255 338,257"
-        fill="none" stroke="#c084fc" stroke-width="1.5" marker-end="url(#arr)"/>
-
-  <!-- Geotrek: cy=269 -->
-  <rect x="20" y="250" width="170" height="38" rx="19"
-        fill="#022c22" stroke="#34d399" stroke-width="1.5"/>
-  <text x="105" y="274" text-anchor="middle"
-        font-family="system-ui,-apple-system,sans-serif"
-        font-size="13" fill="#34d399" font-weight="600">Geotrek</text>
-  <path d="M190,269 C265,269 312,279 338,280"
-        fill="none" stroke="#34d399" stroke-width="1.5" marker-end="url(#arr)"/>
-
-  <!-- Open Agenda: cy=339 -->
-  <rect x="20" y="320" width="170" height="38" rx="19"
-        fill="#450a0a" stroke="#f87171" stroke-width="1.5"/>
-  <text x="105" y="344" text-anchor="middle"
-        font-family="system-ui,-apple-system,sans-serif"
-        font-size="13" fill="#f87171" font-weight="600">Open Agenda</text>
-  <path d="M190,339 C260,339 302,304 338,302"
-        fill="none" stroke="#f87171" stroke-width="1.5" marker-end="url(#arr)"/>
-
-  <!-- GTFS (transports): cy=409 -->
-  <rect x="20" y="390" width="170" height="38" rx="19"
-        fill="#422006" stroke="#f59e0b" stroke-width="1.5"/>
-  <text x="105" y="414" text-anchor="middle"
-        font-family="system-ui,-apple-system,sans-serif"
-        font-size="13" fill="#f59e0b" font-weight="600">GTFS</text>
-  <path d="M190,409 C260,409 296,337 338,336"
-        fill="none" stroke="#f59e0b" stroke-width="1.5" marker-end="url(#arr)"/>
-
-  <!-- Elasa (propriétaire): cy=479 -->
-  <rect x="20" y="460" width="170" height="38" rx="19"
-        fill="#082045" stroke="#60a5fa" stroke-width="1.5"/>
-  <text x="105" y="484" text-anchor="middle"
-        font-family="system-ui,-apple-system,sans-serif"
-        font-size="13" fill="#60a5fa" font-weight="600">Elasa</text>
-  <path d="M190,479 C258,479 292,358 338,357"
-        fill="none" stroke="#60a5fa" stroke-width="1.5" marker-end="url(#arr)"/>
+        font-size="12" fill="#94a3b8" font-weight="600">Sources connectées</text>
+  <line x1="190" y1="310" x2="334" y2="310"
+        stroke="#64748b" stroke-width="1.5" marker-end="url(#arr)"/>
 
   <!-- ═══════════════════════════════════════════════════════════════════
        DEDUP NODE — collecte & dédoublonnage
