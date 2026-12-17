@@ -2,15 +2,15 @@
   <defs>
     <style>
       .code { font-family: Consolas, 'Cascadia Code', 'Courier New', monospace; font-size: 13px; }
-      .ln   { font-family: Consolas, 'Cascadia Code', 'Courier New', monospace; font-size: 12px; fill: #484f58; text-anchor: end; }
+      .ln   { font-family: Consolas, 'Cascadia Code', 'Courier New', monospace; font-size: 12px; fill: #8c959f; text-anchor: end; }
     </style>
   </defs>
 
   <!-- Background -->
-  <rect width="920" height="540" fill="#0d1117"/>
+  <rect width="920" height="540" fill="#ffffff"/>
 
   <!-- Header bar -->
-  <rect width="920" height="46" fill="#161b22"/>
+  <rect width="920" height="46" fill="#f6f8fa"/>
 
   <!-- Traffic lights -->
   <circle cx="22" cy="23" r="6" fill="#ff5f57"/>
@@ -18,19 +18,19 @@
   <circle cx="66" cy="23" r="6" fill="#28c841"/>
 
   <!-- URL bar -->
-  <rect x="88" y="10" width="718" height="26" fill="#21262d" rx="6"/>
-  <text x="447" y="27" font-family="system-ui, -apple-system, sans-serif" font-size="12" fill="#8b949e" text-anchor="middle">elasa.teritorio.xyz<tspan fill="#c9d1d9">/api/0.2/demo_gironde/tourism/pois.geojson</tspan></text>
+  <rect x="88" y="10" width="718" height="26" fill="#eaeef2" rx="6"/>
+  <text x="447" y="27" font-family="system-ui, -apple-system, sans-serif" font-size="12" fill="#57606a" text-anchor="middle">elasa.teritorio.xyz<tspan fill="#1f2328">/api/0.2/demo_gironde/tourism/pois.geojson</tspan></text>
 
   <!-- 200 OK badge -->
   <rect x="818" y="10" width="82" height="26" fill="#1a7f37" rx="6"/>
-  <text x="859" y="27" font-family="system-ui, -apple-system, sans-serif" font-size="12" fill="#aff5b4" text-anchor="middle" font-weight="600">200 OK</text>
+  <text x="859" y="27" font-family="system-ui, -apple-system, sans-serif" font-size="12" fill="#ffffff" text-anchor="middle" font-weight="600">200 OK</text>
 
   <!-- Header / content separator -->
-  <line x1="0" y1="46" x2="920" y2="46" stroke="#21262d" stroke-width="1"/>
+  <line x1="0" y1="46" x2="920" y2="46" stroke="#d0d7de" stroke-width="1"/>
 
   <!-- Line-number gutter -->
-  <rect x="0" y="46" width="42" height="494" fill="#0d1117"/>
-  <line x1="42" y1="46" x2="42" y2="540" stroke="#21262d" stroke-width="1"/>
+  <rect x="0" y="46" width="42" height="494" fill="#f6f8fa"/>
+  <line x1="42" y1="46" x2="42" y2="540" stroke="#d0d7de" stroke-width="1"/>
 
   <!-- ── FEATURE BLOCK LEFT BORDERS ───────────────────────────────────── -->
   <!-- OSM block (lines 3–11): green -->
@@ -40,9 +40,9 @@
 
   <!-- ── SOURCE LINE HIGHLIGHTS ──────────────────────────────────────── -->
   <!-- line 8  "source": OSM -->
-  <rect x="46" y="191" width="874" height="19" fill="#1a7f37" fill-opacity="0.12"/>
+  <rect x="46" y="191" width="874" height="19" fill="#1a7f37" fill-opacity="0.08"/>
   <!-- line 18 "source": ADN -->
-  <rect x="46" y="381" width="874" height="19" fill="#c05621" fill-opacity="0.12"/>
+  <rect x="46" y="381" width="874" height="19" fill="#c05621" fill-opacity="0.08"/>
 
   <!-- ── SOURCE BADGE CHIPS (right margin) ─────────────────────────────── -->
   <!-- OSM badge -->
@@ -58,101 +58,101 @@
 
   <!-- 1  { "type": "FeatureCollection", -->
   <text x="34" y="68"  class="ln">1</text>
-  <text x="52" y="68"  class="code"><tspan fill="#adbac7">{ "</tspan><tspan fill="#6cb6ff">type</tspan><tspan fill="#adbac7">": </tspan><tspan fill="#96d0ff">"FeatureCollection"</tspan><tspan fill="#adbac7">,</tspan></text>
+  <text x="52" y="68"  class="code"><tspan fill="#1f2328">{ "</tspan><tspan fill="#0550ae">type</tspan><tspan fill="#1f2328">": </tspan><tspan fill="#0a3069">"FeatureCollection"</tspan><tspan fill="#1f2328">,</tspan></text>
 
   <!-- 2    "features": [ -->
   <text x="34" y="87"  class="ln">2</text>
-  <text x="68" y="87"  class="code"><tspan fill="#adbac7">"</tspan><tspan fill="#6cb6ff">features</tspan><tspan fill="#adbac7">": [</tspan></text>
+  <text x="68" y="87"  class="code"><tspan fill="#1f2328">"</tspan><tspan fill="#0550ae">features</tspan><tspan fill="#1f2328">": [</tspan></text>
 
   <!-- 3      { -->
   <text x="34" y="106" class="ln">3</text>
-  <text x="84" y="106" class="code" fill="#adbac7">{</text>
+  <text x="84" y="106" class="code" fill="#1f2328">{</text>
 
   <!-- 4        "properties": { -->
   <text x="34" y="125" class="ln">4</text>
-  <text x="100" y="125" class="code"><tspan fill="#adbac7">"</tspan><tspan fill="#6cb6ff">properties</tspan><tspan fill="#adbac7">": {</tspan></text>
+  <text x="100" y="125" class="code"><tspan fill="#1f2328">"</tspan><tspan fill="#0550ae">properties</tspan><tspan fill="#1f2328">": {</tspan></text>
 
   <!-- 5          "name": { "fr-FR": "Marché du Cap-Ferret", "en": "Cape Ferret market" }, -->
   <text x="34" y="144" class="ln">5</text>
-  <text x="116" y="144" class="code"><tspan fill="#adbac7">"</tspan><tspan fill="#6cb6ff">name</tspan><tspan fill="#adbac7">": { "</tspan><tspan fill="#6cb6ff">fr-FR</tspan><tspan fill="#adbac7">": </tspan><tspan fill="#96d0ff">"Marché du Cap-Ferret"</tspan><tspan fill="#adbac7">, "</tspan><tspan fill="#6cb6ff">en</tspan><tspan fill="#adbac7">": </tspan><tspan fill="#96d0ff">"Cape Ferret market"</tspan><tspan fill="#adbac7"> },</tspan></text>
+  <text x="116" y="144" class="code"><tspan fill="#1f2328">"</tspan><tspan fill="#0550ae">name</tspan><tspan fill="#1f2328">": { "</tspan><tspan fill="#0550ae">fr-FR</tspan><tspan fill="#1f2328">": </tspan><tspan fill="#0a3069">"Marché du Cap-Ferret"</tspan><tspan fill="#1f2328">, "</tspan><tspan fill="#0550ae">en</tspan><tspan fill="#1f2328">": </tspan><tspan fill="#0a3069">"Cape Ferret market"</tspan><tspan fill="#1f2328"> },</tspan></text>
 
   <!-- 6          "metadata": { -->
   <text x="34" y="163" class="ln">6</text>
-  <text x="116" y="163" class="code"><tspan fill="#adbac7">"</tspan><tspan fill="#6cb6ff">metadata</tspan><tspan fill="#adbac7">": {</tspan></text>
+  <text x="116" y="163" class="code"><tspan fill="#1f2328">"</tspan><tspan fill="#0550ae">metadata</tspan><tspan fill="#1f2328">": {</tspan></text>
 
   <!-- 7            "osm_id": 176446930, -->
   <text x="34" y="182" class="ln">7</text>
-  <text x="132" y="182" class="code"><tspan fill="#adbac7">"</tspan><tspan fill="#6cb6ff">osm_id</tspan><tspan fill="#adbac7">": </tspan><tspan fill="#f47067">176446930</tspan><tspan fill="#adbac7">,</tspan></text>
+  <text x="132" y="182" class="code"><tspan fill="#1f2328">"</tspan><tspan fill="#0550ae">osm_id</tspan><tspan fill="#1f2328">": </tspan><tspan fill="#cf222e">176446930</tspan><tspan fill="#1f2328">,</tspan></text>
 
   <!-- 8            "source": "© OpenStreetMap contributors" -->
   <text x="34" y="201" class="ln">8</text>
-  <text x="132" y="201" class="code"><tspan fill="#adbac7">"</tspan><tspan fill="#6cb6ff">source</tspan><tspan fill="#adbac7">": </tspan><tspan fill="#96d0ff">"© OpenStreetMap contributors"</tspan></text>
+  <text x="132" y="201" class="code"><tspan fill="#1f2328">"</tspan><tspan fill="#0550ae">source</tspan><tspan fill="#1f2328">": </tspan><tspan fill="#0a3069">"© OpenStreetMap contributors"</tspan></text>
 
   <!-- 9          } -->
   <text x="34" y="220" class="ln">9</text>
-  <text x="116" y="220" class="code" fill="#adbac7">}</text>
+  <text x="116" y="220" class="code" fill="#1f2328">}</text>
 
   <!-- 10       } -->
   <text x="34" y="239" class="ln">10</text>
-  <text x="100" y="239" class="code" fill="#adbac7">}</text>
+  <text x="100" y="239" class="code" fill="#1f2328">}</text>
 
   <!-- 11     }, -->
   <text x="34" y="258" class="ln">11</text>
-  <text x="84"  y="258" class="code" fill="#adbac7">},</text>
+  <text x="84"  y="258" class="code" fill="#1f2328">},</text>
 
   <!-- 12     { -->
   <text x="34" y="277" class="ln">12</text>
-  <text x="84"  y="277" class="code" fill="#adbac7">{</text>
+  <text x="84"  y="277" class="code" fill="#1f2328">{</text>
 
   <!-- 13       "properties": { -->
   <text x="34" y="296" class="ln">13</text>
-  <text x="100" y="296" class="code"><tspan fill="#adbac7">"</tspan><tspan fill="#6cb6ff">properties</tspan><tspan fill="#adbac7">": {</tspan></text>
+  <text x="100" y="296" class="code"><tspan fill="#1f2328">"</tspan><tspan fill="#0550ae">properties</tspan><tspan fill="#1f2328">": {</tspan></text>
 
   <!-- 14         "name": { "fr-FR": "Aire naturelle de camping Les Noisetiers" }, -->
   <text x="34" y="315" class="ln">14</text>
-  <text x="116" y="315" class="code"><tspan fill="#adbac7">"</tspan><tspan fill="#6cb6ff">name</tspan><tspan fill="#adbac7">": { "</tspan><tspan fill="#6cb6ff">fr-FR</tspan><tspan fill="#adbac7">": </tspan><tspan fill="#96d0ff">"Aire naturelle de camping Les Noisetiers"</tspan><tspan fill="#adbac7"> },</tspan></text>
+  <text x="116" y="315" class="code"><tspan fill="#1f2328">"</tspan><tspan fill="#0550ae">name</tspan><tspan fill="#1f2328">": { "</tspan><tspan fill="#0550ae">fr-FR</tspan><tspan fill="#1f2328">": </tspan><tspan fill="#0a3069">"Aire naturelle de camping Les Noisetiers"</tspan><tspan fill="#1f2328"> },</tspan></text>
 
   <!-- 15         "addr": { "city": "Le Porge", "postcode": "33680" }, -->
   <text x="34" y="334" class="ln">15</text>
-  <text x="116" y="334" class="code"><tspan fill="#adbac7">"</tspan><tspan fill="#6cb6ff">addr</tspan><tspan fill="#adbac7">": { "</tspan><tspan fill="#6cb6ff">city</tspan><tspan fill="#adbac7">": </tspan><tspan fill="#96d0ff">"Le Porge"</tspan><tspan fill="#adbac7">, "</tspan><tspan fill="#6cb6ff">postcode</tspan><tspan fill="#adbac7">": </tspan><tspan fill="#96d0ff">"33680"</tspan><tspan fill="#adbac7"> },</tspan></text>
+  <text x="116" y="334" class="code"><tspan fill="#1f2328">"</tspan><tspan fill="#0550ae">addr</tspan><tspan fill="#1f2328">": { "</tspan><tspan fill="#0550ae">city</tspan><tspan fill="#1f2328">": </tspan><tspan fill="#0a3069">"Le Porge"</tspan><tspan fill="#1f2328">, "</tspan><tspan fill="#0550ae">postcode</tspan><tspan fill="#1f2328">": </tspan><tspan fill="#0a3069">"33680"</tspan><tspan fill="#1f2328"> },</tspan></text>
 
   <!-- 16         "phone": ["+33 6 83 79 63 79"], -->
   <text x="34" y="353" class="ln">16</text>
-  <text x="116" y="353" class="code"><tspan fill="#adbac7">"</tspan><tspan fill="#6cb6ff">phone</tspan><tspan fill="#adbac7">": [</tspan><tspan fill="#96d0ff">"+33 6 83 79 63 79"</tspan><tspan fill="#adbac7">],</tspan></text>
+  <text x="116" y="353" class="code"><tspan fill="#1f2328">"</tspan><tspan fill="#0550ae">phone</tspan><tspan fill="#1f2328">": [</tspan><tspan fill="#0a3069">"+33 6 83 79 63 79"</tspan><tspan fill="#1f2328">],</tspan></text>
 
   <!-- 17         "metadata": { -->
   <text x="34" y="372" class="ln">17</text>
-  <text x="116" y="372" class="code"><tspan fill="#adbac7">"</tspan><tspan fill="#6cb6ff">metadata</tspan><tspan fill="#adbac7">": {</tspan></text>
+  <text x="116" y="372" class="code"><tspan fill="#1f2328">"</tspan><tspan fill="#0550ae">metadata</tspan><tspan fill="#1f2328">": {</tspan></text>
 
   <!-- 18           "source": "ADN Tourisme", -->
   <text x="34" y="391" class="ln">18</text>
-  <text x="132" y="391" class="code"><tspan fill="#adbac7">"</tspan><tspan fill="#6cb6ff">source</tspan><tspan fill="#adbac7">": </tspan><tspan fill="#96d0ff">"ADN Tourisme"</tspan><tspan fill="#adbac7">,</tspan></text>
+  <text x="132" y="391" class="code"><tspan fill="#1f2328">"</tspan><tspan fill="#0550ae">source</tspan><tspan fill="#1f2328">": </tspan><tspan fill="#0a3069">"ADN Tourisme"</tspan><tspan fill="#1f2328">,</tspan></text>
 
   <!-- 19           "updated_at": "2026-11-03" -->
   <text x="34" y="410" class="ln">19</text>
-  <text x="132" y="410" class="code"><tspan fill="#adbac7">"</tspan><tspan fill="#6cb6ff">updated_at</tspan><tspan fill="#adbac7">": </tspan><tspan fill="#96d0ff">"2026-11-03"</tspan></text>
+  <text x="132" y="410" class="code"><tspan fill="#1f2328">"</tspan><tspan fill="#0550ae">updated_at</tspan><tspan fill="#1f2328">": </tspan><tspan fill="#0a3069">"2026-11-03"</tspan></text>
 
   <!-- 20       } -->
   <text x="34" y="429" class="ln">20</text>
-  <text x="116" y="429" class="code" fill="#adbac7">}</text>
+  <text x="116" y="429" class="code" fill="#1f2328">}</text>
 
   <!-- 21     } -->
   <text x="34" y="448" class="ln">21</text>
-  <text x="100" y="448" class="code" fill="#adbac7">}</text>
+  <text x="100" y="448" class="code" fill="#1f2328">}</text>
 
   <!-- 22   } -->
   <text x="34" y="467" class="ln">22</text>
-  <text x="84"  y="467" class="code" fill="#adbac7">}</text>
+  <text x="84"  y="467" class="code" fill="#1f2328">}</text>
 
   <!-- 23  ] -->
   <text x="34" y="486" class="ln">23</text>
-  <text x="68"  y="486" class="code" fill="#adbac7">]</text>
+  <text x="68"  y="486" class="code" fill="#1f2328">]</text>
 
   <!-- 24 } -->
   <text x="34" y="505" class="ln">24</text>
-  <text x="52"  y="505" class="code" fill="#adbac7">}</text>
+  <text x="52"  y="505" class="code" fill="#1f2328">}</text>
 
   <!-- Bottom annotation -->
-  <text x="900" y="530" font-family="system-ui, -apple-system, sans-serif" font-size="11" fill="#484f58" text-anchor="end">3 578 features · 2 sources</text>
+  <text x="900" y="530" font-family="system-ui, -apple-system, sans-serif" font-size="11" fill="#8c959f" text-anchor="end">3 578 features · 2 sources</text>
 
 </svg>

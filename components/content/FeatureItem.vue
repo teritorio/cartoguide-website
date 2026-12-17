@@ -120,14 +120,24 @@ onUnmounted(() => {
               </button>
             </div>
           </template>
-          <img
-            v-else-if="image"
-            :src="image"
-            :alt="title"
-            class="h-full w-full object-cover"
-            :style="imagePosition ? { objectPosition: imagePosition } : undefined"
-            loading="lazy"
-          >
+          <template v-else-if="image">
+            <img
+              :src="image"
+              :alt="title"
+              class="h-full w-full object-cover"
+              :style="imagePosition ? { objectPosition: imagePosition } : undefined"
+              loading="lazy"
+            >
+            <div class="absolute bottom-3 right-3">
+              <button
+                class="flex size-9 items-center justify-center rounded-full bg-black/40 text-white transition-colors hover:bg-black/60"
+                aria-label="Agrandir"
+                @click="expand"
+              >
+                <UIcon name="i-lucide-expand" class="size-4" />
+              </button>
+            </div>
+          </template>
         </div>
 
         <!-- Placeholder when no visual -->
@@ -140,11 +150,11 @@ onUnmounted(() => {
     </UContainer>
   </div>
 
-  <!-- Expanded video modal -->
+  <!-- Expanded media modal (video or image) -->
   <Teleport to="body">
     <Transition name="fade">
       <div
-        v-if="isExpanded && video"
+        v-if="isExpanded"
         class="fixed inset-0 z-50 flex items-center justify-center bg-black/80 p-4"
         @click.self="collapse"
       >
@@ -157,6 +167,7 @@ onUnmounted(() => {
         </button>
         <div class="w-full max-w-7xl">
           <video
+            v-if="video"
             ref="expandedVideoEl"
             :src="video"
             loop
@@ -164,6 +175,12 @@ onUnmounted(() => {
             playsinline
             class="w-full rounded-t-2xl object-contain max-h-[88vh]"
           />
+          <img
+            v-else-if="image"
+            :src="image"
+            :alt="title"
+            class="w-full rounded-t-2xl object-contain max-h-[88vh]"
+          >
           <div class="rounded-b-2xl bg-primary-700/90 px-4 py-2.5 backdrop-blur-sm">
             <span class="text-sm font-medium text-white">{{ title }}</span>
           </div>
