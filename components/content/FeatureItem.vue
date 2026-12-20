@@ -80,8 +80,11 @@ onUnmounted(() => {
     <div v-if="isReversed" class="feature-dots absolute inset-0 pointer-events-none opacity-[0.25]" />
     <UContainer class="relative">
       <div
-        class="grid grid-cols-1 items-center gap-8 sm:gap-12 lg:grid-cols-2 lg:gap-16"
-        :class="isReversed ? 'lg:[&>*:first-child]:order-last' : ''"
+        class="grid grid-cols-1 items-center gap-8 sm:gap-12 lg:gap-16"
+        :class="[
+          (video || image) ? 'lg:grid-cols-2' : 'max-w-2xl',
+          isReversed ? 'lg:[&>*:first-child]:order-last' : '',
+        ]"
       >
         <!-- Text side -->
         <div>
@@ -139,13 +142,6 @@ onUnmounted(() => {
             </div>
           </template>
         </div>
-
-        <!-- Placeholder when no visual -->
-        <div
-          v-else
-          class="hidden rounded-2xl border border-slate-200 bg-slate-50 lg:block"
-          aria-hidden="true"
-        />
       </div>
     </UContainer>
   </div>

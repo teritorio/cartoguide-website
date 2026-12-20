@@ -219,7 +219,6 @@ variant: accent
   ---
   icon: i-lucide-layers-2
   title: Thèmes multi-tenant
-  image: /images/features/placeholder.svg
   ---
   Un même projet peut proposer plusieurs cartographies thématiques — tourisme, alimentation, mobilité — chacune avec sa propre couche de données, son menu et son identité visuelle. Idéal pour les territoires qui gèrent plusieurs dispositifs cartographiques.
   ::
@@ -228,7 +227,6 @@ variant: accent
   ---
   icon: i-lucide-palette
   title: Personnalisation graphique
-  image: /images/features/placeholder.svg
   ---
   Configurez le logo, le favicon et les fonds de carte pour chaque thème. Votre carte reflète l'identité visuelle de votre territoire ou de votre organisation.
   ::
@@ -237,7 +235,6 @@ variant: accent
   ---
   icon: i-lucide-bar-chart-2
   title: Analytics à la demande
-  image: /images/features/placeholder.svg
   ---
   Activez Matomo (hébergement souverain) ou Google Tag Manager selon votre politique de données. Google Search Console est également configurable par thème.
   ::
@@ -246,7 +243,6 @@ variant: accent
   ---
   icon: i-lucide-toggle-right
   title: Activation de services par thème
-  image: /images/features/placeholder.svg
   ---
   Activez ou désactivez les favoris, le mode explorer, les isochrones et le signalement de problème indépendamment pour chaque thème. Adaptez les fonctionnalités disponibles à chaque usage et à chaque public.
   ::
@@ -255,7 +251,6 @@ variant: accent
   ---
   icon: i-lucide-layout-grid
   title: Configuration des menus
-  image: /images/features/placeholder.svg
   ---
   Organisez les catégories, sous-catégories et filtres depuis le back-office. Choisissez entre 4, 8, 12 ou 16 items par bloc, en disposition horizontale ou verticale.
   ::
@@ -264,7 +259,6 @@ variant: accent
   ---
   icon: i-lucide-table
   title: Gestion des filtres et des champs
-  image: /images/features/placeholder.svg
   ---
   Définissez les filtres par valeur, les champs affichés en pop-up et en fiche détail, et les colonnes visibles en vue liste. Chaque thème dispose de sa propre configuration.
   ::

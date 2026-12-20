@@ -219,7 +219,6 @@ variant: accent
   ---
   icon: i-lucide-layers-2
   title: Temas multi-tenant
-  image: /images/features/placeholder.svg
   ---
   Un mismo proyecto puede ofrecer varias cartografías temáticas — turismo, alimentación, movilidad — cada una con su propia capa de datos, menú e identidad visual. Ideal para territorios que gestionan varios dispositivos cartográficos.
   ::
@@ -228,7 +227,6 @@ variant: accent
   ---
   icon: i-lucide-palette
   title: Personalización gráfica
-  image: /images/features/placeholder.svg
   ---
   Configure el logotipo, el favicon y los fondos de mapa para cada tema. Su mapa refleja la identidad visual de su territorio u organización.
   ::
@@ -237,7 +235,6 @@ variant: accent
   ---
   icon: i-lucide-bar-chart-2
   title: Analítica a la carta
-  image: /images/features/placeholder.svg
   ---
   Active Matomo (alojamiento soberano) o Google Tag Manager según su política de datos. Google Search Console también es configurable por tema.
   ::
@@ -246,7 +243,6 @@ variant: accent
   ---
   icon: i-lucide-toggle-right
   title: Activación de servicios por tema
-  image: /images/features/placeholder.svg
   ---
   Active o desactive los favoritos, el modo explorador, las isócronas y el reporte de problemas de forma independiente para cada tema. Adapte las funcionalidades disponibles a cada uso y público.
   ::
@@ -255,7 +251,6 @@ variant: accent
   ---
   icon: i-lucide-layout-grid
   title: Configuración de menús
-  image: /images/features/placeholder.svg
   ---
   Organice las categorías, subcategorías y filtros desde el back-office. Elija entre 4, 8, 12 o 16 elementos por bloque, en disposición horizontal o vertical.
   ::
@@ -264,7 +259,6 @@ variant: accent
   ---
   icon: i-lucide-table
   title: Gestión de filtros y campos
-  image: /images/features/placeholder.svg
   ---
   Defina los filtros por valor, los campos mostrados en pop-up y ficha detalle, y las columnas visibles en vista lista. Cada tema dispone de su propia configuración.
   ::

@@ -219,7 +219,6 @@ variant: accent
   ---
   icon: i-lucide-layers-2
   title: Multi-tenant themes
-  image: /images/features/placeholder.svg
   ---
   A single project can offer multiple thematic maps — tourism, food, mobility — each with its own data layer, menu and visual identity. Ideal for territories managing several mapping deployments.
   ::
@@ -228,7 +227,6 @@ variant: accent
   ---
   icon: i-lucide-palette
   title: Visual customization
-  image: /images/features/placeholder.svg
   ---
   Configure the logo, favicon and basemaps for each theme. Your map reflects the visual identity of your territory or organization.
   ::
@@ -237,7 +235,6 @@ variant: accent
   ---
   icon: i-lucide-bar-chart-2
   title: On-demand analytics
-  image: /images/features/placeholder.svg
   ---
   Enable Matomo (sovereign hosting) or Google Tag Manager according to your data policy. Google Search Console is also configurable per theme.
   ::
@@ -246,7 +243,6 @@ variant: accent
   ---
   icon: i-lucide-toggle-right
   title: Per-theme service activation
-  image: /images/features/placeholder.svg
   ---
   Independently enable or disable favorites, explorer mode, isochrones and issue reporting for each theme. Tailor available features to each use case and audience.
   ::
@@ -255,7 +251,6 @@ variant: accent
   ---
   icon: i-lucide-layout-grid
   title: Menu configuration
-  image: /images/features/placeholder.svg
   ---
   Organize categories, sub-categories and filters from the back-office. Choose between 4, 8, 12 or 16 items per block, in horizontal or vertical layout.
   ::
@@ -264,7 +259,6 @@ variant: accent
   ---
   icon: i-lucide-table
   title: Filter and field management
-  image: /images/features/placeholder.svg
   ---
   Define value-based filters, fields displayed in pop-ups and detail sheets, and columns visible in list view. Each theme has its own configuration.
   ::
