@@ -51,7 +51,7 @@ export default defineNuxtConfig({
 
   i18n: {
     baseUrl: 'https://cartoguide.teritorio.xyz',
-    strategy: 'prefix',
+    strategy: 'prefix_and_default',
     defaultLocale: 'fr',
     trailingSlash: true,
     langDir: 'locales',
@@ -73,12 +73,20 @@ export default defineNuxtConfig({
 
   nitro: {
     prerender: {
-      routes: ['fr', 'en', 'es'].flatMap(locale => [
-        `/${locale}`,
-        `/${locale}/features`,
-        `/${locale}/contact`,
-        `/${locale}/news`,
-      ]),
+      routes: [
+        // Root routes for default locale (prefix_and_default strategy)
+        '/',
+        '/features',
+        '/contact',
+        '/news',
+        // Prefixed routes for all locales
+        ...(['fr', 'en', 'es'].flatMap(locale => [
+          `/${locale}`,
+          `/${locale}/features`,
+          `/${locale}/contact`,
+          `/${locale}/news`,
+        ])),
+      ],
     },
   },
 
