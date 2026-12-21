@@ -82,12 +82,12 @@ onUnmounted(() => {
       <div
         class="grid grid-cols-1 items-center gap-8 sm:gap-12 lg:gap-16"
         :class="[
-          (video || image) ? 'lg:grid-cols-2' : 'max-w-2xl',
+          (video || image) ? 'lg:grid-cols-2' : '',
           isReversed ? 'lg:[&>*:first-child]:order-last' : '',
         ]"
       >
         <!-- Text side -->
-        <div>
+        <div :class="!(video || image) && ['max-w-2xl', isReversed ? 'ml-auto' : '']">
           <div v-if="icon" class="mb-4 flex size-12 items-center justify-center rounded-xl" :class="iconBg">
             <UIcon :name="icon" class="size-6" :class="iconColor" />
           </div>
