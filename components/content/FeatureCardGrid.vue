@@ -12,7 +12,7 @@ provide('featureSectionBg', ref('accent'))
 </script>
 
 <template>
-  <UContainer class="pb-12 sm:pb-16">
+  <UContainer class="py-12 sm:py-16">
     <div class="grid grid-cols-1 gap-4" :class="gridClass">
       <MDCSlot :use="$slots.default" />
     </div>
