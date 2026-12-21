@@ -80,11 +80,14 @@ export default defineNuxtConfig({
         '/contact',
         '/news',
         // Prefixed routes for all locales
+        // Use-cases page
+        '/use-cases',
         ...(['fr', 'en', 'es'].flatMap(locale => [
           `/${locale}`,
           `/${locale}/features`,
           `/${locale}/contact`,
           `/${locale}/news`,
+          `/${locale}/use-cases`,
         ])),
       ],
     },

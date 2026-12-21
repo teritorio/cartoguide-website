@@ -19,6 +19,9 @@ html {
   /* Unified heading color token */
   --color-heading: var(--color-slate-900);
 
+  /* Accessibility: override Nuxt UI muted text to meet WCAG AA (4.5:1 on white) */
+  --ui-text-muted: var(--color-slate-500);
+
   /* Primary — brand blue */
   --color-sky-50: #eff6fe;
   --color-sky-100: #dbecfb;

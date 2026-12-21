@@ -14,7 +14,7 @@ defineProps<{
       <SectionHeader :headline="headline" :title="title" />
       <div class="mt-12">
         <div class="flex h-[350px] w-full items-center justify-center overflow-hidden rounded-2xl border border-slate-200 bg-slate-200 sm:h-[500px]">
-          <div class="flex flex-col items-center gap-4 text-slate-400">
+          <div class="flex flex-col items-center gap-4 text-slate-500">
             <div class="flex h-20 w-20 items-center justify-center rounded-full bg-slate-300">
               <UIcon name="i-lucide-play" class="size-10 translate-x-0.5" />
             </div>
