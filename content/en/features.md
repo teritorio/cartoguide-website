@@ -215,52 +215,54 @@ description: "CartoGuide is fully administered from the Elasa back-office, with 
 variant: accent
 ---
 
-  ::feature-item
-  ---
-  icon: i-lucide-layers-2
-  title: Multi-tenant themes
-  ---
-  A single project can offer multiple thematic maps — tourism, food, mobility — each with its own data layer, menu and visual identity. Ideal for territories managing several mapping deployments.
-  ::
+  ::feature-card-grid
+    :::feature-card
+    ---
+    icon: i-lucide-layers-2
+    title: Multi-tenant themes
+    ---
+    A single project can offer multiple thematic maps — tourism, food, mobility — each with its own data layer, menu and visual identity. Ideal for territories managing several mapping deployments.
+    :::
 
-  ::feature-item
-  ---
-  icon: i-lucide-palette
-  title: Visual customization
-  ---
-  Configure the logo, favicon and basemaps for each theme. Your map reflects the visual identity of your territory or organization.
-  ::
+    :::feature-card
+    ---
+    icon: i-lucide-palette
+    title: Visual customization
+    ---
+    Configure the logo, favicon and basemaps for each theme. Your map reflects the visual identity of your territory or organization.
+    :::
 
-  ::feature-item
-  ---
-  icon: i-lucide-bar-chart-2
-  title: On-demand analytics
-  ---
-  Enable Matomo (sovereign hosting) or Google Tag Manager according to your data policy. Google Search Console is also configurable per theme.
-  ::
+    :::feature-card
+    ---
+    icon: i-lucide-bar-chart-2
+    title: On-demand analytics
+    ---
+    Enable Matomo (sovereign hosting) or Google Tag Manager according to your data policy. Google Search Console is also configurable per theme.
+    :::
 
-  ::feature-item
-  ---
-  icon: i-lucide-toggle-right
-  title: Per-theme service activation
-  ---
-  Independently enable or disable favorites, explorer mode, isochrones and issue reporting for each theme. Tailor available features to each use case and audience.
-  ::
+    :::feature-card
+    ---
+    icon: i-lucide-toggle-right
+    title: Per-theme service activation
+    ---
+    Independently enable or disable favorites, explorer mode, isochrones and issue reporting for each theme. Tailor available features to each use case and audience.
+    :::
 
-  ::feature-item
-  ---
-  icon: i-lucide-layout-grid
-  title: Menu configuration
-  ---
-  Organize categories, sub-categories and filters from the back-office. Choose between 4, 8, 12 or 16 items per block, in horizontal or vertical layout.
-  ::
+    :::feature-card
+    ---
+    icon: i-lucide-layout-grid
+    title: Menu configuration
+    ---
+    Organize categories, sub-categories and filters from the back-office. Choose between 4, 8, 12 or 16 items per block, in horizontal or vertical layout.
+    :::
 
-  ::feature-item
-  ---
-  icon: i-lucide-table
-  title: Filter and field management
-  ---
-  Define value-based filters, fields displayed in pop-ups and detail sheets, and columns visible in list view. Each theme has its own configuration.
+    :::feature-card
+    ---
+    icon: i-lucide-table
+    title: Filter and field management
+    ---
+    Define value-based filters, fields displayed in pop-ups and detail sheets, and columns visible in list view. Each theme has its own configuration.
+    :::
   ::
 
 ::

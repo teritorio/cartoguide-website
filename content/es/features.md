@@ -215,52 +215,54 @@ description: "CartoGuide se administra íntegramente desde el back-office Elasa,
 variant: accent
 ---
 
-  ::feature-item
-  ---
-  icon: i-lucide-layers-2
-  title: Temas multi-tenant
-  ---
-  Un mismo proyecto puede ofrecer varias cartografías temáticas — turismo, alimentación, movilidad — cada una con su propia capa de datos, menú e identidad visual. Ideal para territorios que gestionan varios dispositivos cartográficos.
-  ::
+  ::feature-card-grid
+    :::feature-card
+    ---
+    icon: i-lucide-layers-2
+    title: Temas multi-tenant
+    ---
+    Un mismo proyecto puede ofrecer varias cartografías temáticas — turismo, alimentación, movilidad — cada una con su propia capa de datos, menú e identidad visual. Ideal para territorios que gestionan varios dispositivos cartográficos.
+    :::
 
-  ::feature-item
-  ---
-  icon: i-lucide-palette
-  title: Personalización gráfica
-  ---
-  Configure el logotipo, el favicon y los fondos de mapa para cada tema. Su mapa refleja la identidad visual de su territorio u organización.
-  ::
+    :::feature-card
+    ---
+    icon: i-lucide-palette
+    title: Personalización gráfica
+    ---
+    Configure el logotipo, el favicon y los fondos de mapa para cada tema. Su mapa refleja la identidad visual de su territorio u organización.
+    :::
 
-  ::feature-item
-  ---
-  icon: i-lucide-bar-chart-2
-  title: Analítica a la carta
-  ---
-  Active Matomo (alojamiento soberano) o Google Tag Manager según su política de datos. Google Search Console también es configurable por tema.
-  ::
+    :::feature-card
+    ---
+    icon: i-lucide-bar-chart-2
+    title: Analítica a la carta
+    ---
+    Active Matomo (alojamiento soberano) o Google Tag Manager según su política de datos. Google Search Console también es configurable por tema.
+    :::
 
-  ::feature-item
-  ---
-  icon: i-lucide-toggle-right
-  title: Activación de servicios por tema
-  ---
-  Active o desactive los favoritos, el modo explorador, las isócronas y el reporte de problemas de forma independiente para cada tema. Adapte las funcionalidades disponibles a cada uso y público.
-  ::
+    :::feature-card
+    ---
+    icon: i-lucide-toggle-right
+    title: Activación de servicios por tema
+    ---
+    Active o desactive los favoritos, el modo explorador, las isócronas y el reporte de problemas de forma independiente para cada tema. Adapte las funcionalidades disponibles a cada uso y público.
+    :::
 
-  ::feature-item
-  ---
-  icon: i-lucide-layout-grid
-  title: Configuración de menús
-  ---
-  Organice las categorías, subcategorías y filtros desde el back-office. Elija entre 4, 8, 12 o 16 elementos por bloque, en disposición horizontal o vertical.
-  ::
+    :::feature-card
+    ---
+    icon: i-lucide-layout-grid
+    title: Configuración de menús
+    ---
+    Organice las categorías, subcategorías y filtros desde el back-office. Elija entre 4, 8, 12 o 16 elementos por bloque, en disposición horizontal o vertical.
+    :::
 
-  ::feature-item
-  ---
-  icon: i-lucide-table
-  title: Gestión de filtros y campos
-  ---
-  Defina los filtros por valor, los campos mostrados en pop-up y ficha detalle, y las columnas visibles en vista lista. Cada tema dispone de su propia configuración.
+    :::feature-card
+    ---
+    icon: i-lucide-table
+    title: Gestión de filtros y campos
+    ---
+    Defina los filtros por valor, los campos mostrados en pop-up y ficha detalle, y las columnas visibles en vista lista. Cada tema dispone de su propia configuración.
+    :::
   ::
 
 ::
