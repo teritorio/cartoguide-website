@@ -26,7 +26,7 @@ defineProps<{
     <p v-if="question" class="mb-3 font-semibold text-sky-700">
       {{ question }}
     </p>
-    <div class="use-case-body text-base leading-relaxed text-slate-600">
+    <div class="text-base leading-relaxed text-slate-600 [&_strong]:mt-5 [&_strong]:mb-1 [&_strong]:block [&_strong]:font-semibold [&_strong]:not-italic [&_strong]:text-sky-700">
       <MDCSlot :use="$slots.default" />
     </div>
     <div v-if="link" class="mt-5">
@@ -42,9 +42,3 @@ defineProps<{
     </div>
   </div>
 </template>
-
-<style scoped>
-.use-case-body :deep(strong) {
-  @apply block mt-5 mb-1 font-semibold text-sky-700 not-italic;
-}
-</style>
