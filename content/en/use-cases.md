@@ -1,12 +1,12 @@
 ---
-title: "CartoGuide Use Cases — Tourism, Local Authorities, Food & Health"
-description: "CartoGuide deployed for tourist offices, local authorities, short supply chains and healthcare communities. 34 references across France and overseas."
+title: "CartoGuide Use Cases — Local Authorities, Tourism, Food, Health & Accessibility"
+description: "CartoGuide deployed for local authorities, tourist offices, short supply chains, healthcare communities and campuses. 34 references across France and overseas."
 ---
 
 ::page-header
 ---
 headline: Use Cases
-title: CartoGuide, tailored to your sector
+title: CartoGuide in practice
 description: "34 territorial organizations trust CartoGuide to showcase their data — from tourism to healthcare, including local food systems."
 ---
 ::
@@ -14,52 +14,111 @@ description: "34 territorial organizations trust CartoGuide to showcase their da
 ::use-cases-grid
 ---
 headline: Sectors
-title: Four domains, one solution
+title: One solution, concrete use cases
 description: "CartoGuide adapts to the specific needs of each territorial sector, with custom configurations and data sources."
 ---
 
   ::use-case-card
   ---
-  icon: i-lucide-compass
-  title: Tourism & attractiveness
-  screenshot: /use-cases/screenshot-tourisme.webp
-  link: https://infoalacarte.fr
-  linkLabel: See Grand Dax map
+  icon: i-lucide-building-2
+  category: Local authorities
+  title: Better understanding local facilities and informing residents
   ---
-  Give your visitors every reason to stay longer. Tourist offices, destinations and spa resorts bring together accommodations, restaurants, activities and trails on a single map enriched from your tourism information systems (Sirtaqui, Apidae, Tourinsoft). Favorites, QR code sharing and embeddable widget for partners — everything you need to extend the stay.
+  **Which school district covers my address?**
+
+  Which childminders have a vacancy near me? Which roadworks notices apply to my street?
+
+  CartoGuide lets residents browse the school map, locate public facilities and services, discover urban planning projects or identify protected areas.
+
+  **Where should we install new bike racks?**
+
+  In CartoGuide, local government staff cross-reference their GIS data with OpenStreetMap to identify public facilities without nearby bike parking. They verify on-site and update the municipal asset inventory.
+
+  This same inventory can feed an equipment observatory.
   ::
 
   ::use-case-card
   ---
-  icon: i-lucide-building-2
-  title: Local authorities
-  screenshot: /use-cases/screenshot-collectivites.webp
-  link: https://carte.mairie-begles.fr
-  linkLabel: See Bègles map
+  icon: i-lucide-store
+  category: Local authorities · Local commerce
+  title: From a business directory to a local observatory
+  question: How do we monitor the retail offer, town by town?
+  link: https://acheteralons.fr
+  linkLabel: Read the Lons-le-Saunier project profile
   ---
-  Bring residents closer to the services that matter to them. Municipalities, inter-municipal communities and departments publish their facilities, public services, businesses and local resources with a single click. Native connections to INSEE, OSM and your back-office data — one map, always up to date.
+  In Lons-le-Saunier, CartoGuide brought together the town centre businesses and ways to reach them on a single map. The city's GIS team now reuses this data, quality-checked with Clearance, to feed another portal.
+
+  In the Landes, our demonstrator illustrates another use. Staff find in Grist the bakeries listed in CartoGuide. They can track accompanied businesses and keep their notes updated at every sync.
+  ::
+
+  ::use-case-card
+  ---
+  icon: i-lucide-calendar
+  category: Local authorities · Community life
+  title: Publishing an agenda on the map without re-entering events
+  question: Where can I join a parent-child workshop next Wednesday?
+  link: https://www.parentalite40.fr/
+  linkLabel: Discover the Parentalité 40 directory
+  ---
+  In the Landes, the parenting directory team enters workshops and meetings in Grist. CartoGuide pulls this information so families can find nearby events at a glance.
+
+  Your partners already publish their events on OpenAgenda? CartoGuide can display them on the map too — as in Bègles and across the CINOR territory in Réunion Island.
+  ::
+
+  ::use-case-card
+  ---
+  icon: i-lucide-compass
+  category: Tourism & attractiveness
+  title: Taking the tourist office's recommendations with you
+  question: Where can we cycle with the kids from the campsite?
+  link: https://infoalacarte.fr
+  linkLabel: Discover the Grand Dax map
+  ---
+  At the welcome desk, the advisor suggests a cycling route, a picnic spot and a visit on the way back. The family scans a QR code and finds this selection on their phone, saved in their travel journal.
+
+  CartoGuide combines your tourism information system (Tourinsoft, Apidae…) with practical OpenStreetMap data such as water points and bike parking.
   ::
 
   ::use-case-card
   ---
   icon: i-lucide-leaf
-  title: Food & short supply chains
-  screenshot: /use-cases/screenshot-alimentation.webp
+  category: Food & short supply chains
+  title: Keeping the local producers directory alive
+  question: Where can I buy vegetables direct from the farm on Saturday morning?
   link: https://alimentation.pays-alo.fr/
-  linkLabel: See Pays ALO map
+  linkLabel: Browse the Pays Adour Landes Océanes map
   ---
-  Connect local producers and consumers. Territories map their producers, markets, CSA farms and gourmet routes to boost local consumption and strengthen the territory's food resilience.
+  With CartoGuide, residents can find farms, markets and collection points offering the products they're looking for, along with opening days and hours.
+
+  For teams running a local food project (PAT), the map also highlights under-served areas and helps coordinate information updates with producers and municipalities.
   ::
 
   ::use-case-card
   ---
   icon: i-lucide-heart-pulse
-  title: Healthcare
-  screenshot: /use-cases/screenshot-sante.webp
+  category: Healthcare
+  title: A shared directory to guide patients
+  question: Where can I find a physiotherapist who sees children?
   link: https://carte.boostupsante.fr
-  linkLabel: See CPTS Boost'UP map
+  linkLabel: Discover the CPTS Boost'Up Santé project
   ---
-  Make healthcare accessible in your catchment area. Healthcare professional communities publish an interactive map directory of local health professionals, filterable by specialty, accessibility and care options — so every resident finds the right practitioner, in the right place.
+  CartoGuide links health professionals listed in the Ameli health directory (data.gouv.fr) to their practice locations mapped in OpenStreetMap.
+
+  The local healthcare professional community (CPTS) enriches these records with information gathered from its members — for example specifying which practitioners accept children and at which practice.
+  ::
+
+  ::use-case-card
+  ---
+  icon: i-lucide-accessibility
+  category: Accessibility
+  title: Planning your journeys around campus
+  question: Which entrance can I use to reach the lecture hall in a wheelchair?
+  link: https://plan.univ-brest.fr
+  linkLabel: Discover the Tous EGO mapping workshops
+  ---
+  At the University of Western Brittany, students and staff survey the campus together to record obstacles and features that make getting around easier.
+
+  As part of the Tous EGO project, these surveys enrich OpenStreetMap. CartoGuide lets users locate automatic doors, lifts and kerb cuts before heading out.
   ::
 
 ::

@@ -1,12 +1,12 @@
 ---
-title: "Casos de uso CartoGuide — Turismo, Colectividades, Alimentación, Salud"
-description: "CartoGuide desplegado para oficinas de turismo, colectividades, circuitos cortos y comunidades sanitarias. 34 referencias en Francia y ultramar."
+title: "Casos de uso CartoGuide — Colectividades, Turismo, Alimentación, Salud y Accesibilidad"
+description: "CartoGuide desplegado para colectividades, oficinas de turismo, circuitos cortos, comunidades sanitarias y campus. 34 referencias en Francia y ultramar."
 ---
 
 ::page-header
 ---
 headline: Casos de uso
-title: CartoGuide, adaptado a su sector
+title: CartoGuide en la práctica
 description: "34 organizaciones territoriales confían en CartoGuide para valorizar sus datos — del turismo a la salud, pasando por la alimentación local."
 ---
 ::
@@ -14,52 +14,111 @@ description: "34 organizaciones territoriales confían en CartoGuide para valori
 ::use-cases-grid
 ---
 headline: Sectores de actividad
-title: Cuatro ámbitos, una solución
+title: Una solución, usos concretos
 description: "CartoGuide se adapta a las necesidades específicas de cada sector territorial, con configuraciones y fuentes de datos a medida."
 ---
 
   ::use-case-card
   ---
-  icon: i-lucide-compass
-  title: Turismo y atractivo territorial
-  screenshot: /use-cases/screenshot-tourisme.webp
-  link: https://infoalacarte.fr
-  linkLabel: Ver el mapa Grand Dax
+  icon: i-lucide-building-2
+  category: Colectividades territoriales
+  title: Conocer mejor los equipamientos del territorio e informar a los habitantes
   ---
-  Dé a sus visitantes razones para quedarse más tiempo. Oficinas de turismo, destinos y estaciones termales centralizan alojamientos, restaurantes, actividades y rutas en un mapa enriquecido desde sus SIT turísticos (Sirtaqui, Apidae, Tourinsoft). Favoritos, compartición por QR y widget integrable para socios — todo lo necesario para prolongar la estancia.
+  **¿De qué colegio depende mi domicilio?**
+
+  ¿Qué cuidadoras infantiles tienen plaza libre cerca de mí? ¿Qué avisos de obras afectan a mi calle?
+
+  CartoGuide permite a los habitantes consultar el mapa escolar, localizar equipamientos y servicios públicos, descubrir proyectos urbanísticos o identificar zonas protegidas.
+
+  **¿Dónde instalar nuevos aparcabicicletas?**
+
+  En CartoGuide, los agentes cruzan los datos de su sistema de información geográfica (SIG) con OpenStreetMap para identificar equipamientos públicos sin aparcamiento de bicicletas cercano. Verifican in situ y completan el inventario del patrimonio municipal.
+
+  Este mismo inventario puede alimentar un observatorio de equipamientos.
   ::
 
   ::use-case-card
   ---
-  icon: i-lucide-building-2
-  title: Colectividades territoriales
-  screenshot: /use-cases/screenshot-collectivites.webp
-  link: https://carte.mairie-begles.fr
-  linkLabel: Ver el mapa de Bègles
+  icon: i-lucide-store
+  category: Colectividades · Comercio de proximidad
+  title: Del directorio de comercios al observatorio local
+  question: ¿Cómo seguir la oferta comercial, municipio a municipio?
+  link: https://acheteralons.fr
+  linkLabel: Leer la ficha de proyecto de Lons-le-Saunier
   ---
-  Acerque a sus habitantes los servicios que les conciernen. Municipios, mancomunidades y departamentos publican en un clic sus equipamientos, servicios públicos, comercios y recursos locales. Conexión nativa a datos INSEE, OSM y su back-office — un único mapa, siempre actualizado.
+  En Lons-le-Saunier, CartoGuide permitió reunir en un mismo mapa los comercios del centro urbano y las formas de acceder a ellos. Hoy, el servicio SIG del Ayuntamiento reutiliza estos datos, controlados con Clearance, para alimentar otro portal.
+
+  En las Landas, nuestro demostrador ilustra otro uso. Los agentes encuentran en Grist las panaderías registradas en CartoGuide. Pueden hacer el seguimiento de los comercios acompañados y conservar sus anotaciones en cada actualización.
+  ::
+
+  ::use-case-card
+  ---
+  icon: i-lucide-calendar
+  category: Colectividades · Vida local
+  title: Publicar una agenda en el mapa sin volver a introducir los eventos
+  question: ¿Dónde participar en un taller padres-hijos el próximo miércoles?
+  link: https://www.parentalite40.fr/
+  linkLabel: Descubrir el directorio Parentalité 40
+  ---
+  En las Landas, el equipo del directorio de parentalidad registra talleres y encuentros en Grist. CartoGuide recoge esta información para que las familias puedan encontrar las citas cerca de casa.
+
+  ¿Sus socios ya publican sus eventos en OpenAgenda? CartoGuide puede mostrarlos también en el mapa, como en Bègles y en el territorio de la CINOR, en La Reunión.
+  ::
+
+  ::use-case-card
+  ---
+  icon: i-lucide-compass
+  category: Turismo y atractivo territorial
+  title: Llevar los consejos de la oficina de turismo a todas partes
+  question: ¿Dónde ir en bici en familia desde el camping?
+  link: https://infoalacarte.fr
+  linkLabel: Descubrir el mapa del Grand Dax
+  ---
+  En la recepción, el asesor propone una ruta en bicicleta, una parada para el picnic y una visita de regreso. La familia escanea un código QR y encuentra esta selección en su teléfono, guardada en su diario de viaje.
+
+  CartoGuide combina las ofertas de su sistema de información turística (Tourinsoft, Apidae…) con información práctica de OpenStreetMap, como puntos de agua o aparcamientos de bicicletas.
   ::
 
   ::use-case-card
   ---
   icon: i-lucide-leaf
-  title: Alimentación y circuitos cortos
-  screenshot: /use-cases/screenshot-alimentation.webp
+  category: Alimentación y circuitos cortos
+  title: Mantener vivo el inventario de productores locales
+  question: ¿Dónde comprar verduras directamente el sábado por la mañana?
   link: https://alimentation.pays-alo.fr/
-  linkLabel: Ver el mapa Pays ALO
+  linkLabel: Explorar el mapa del Pays Adour Landes Océanes
   ---
-  Conecte productores y consumidores locales. Los territorios cartografían sus productores, mercados, grupos de consumo y rutas gastronómicas para impulsar el consumo de proximidad y reforzar la resiliencia alimentaria del territorio.
+  Con CartoGuide, los habitantes localizan granjas, mercados y puntos de recogida que ofrecen los productos buscados, con sus días y horarios de venta.
+
+  Para el equipo que gestiona un proyecto alimentario territorial (PAT), el mapa también sirve para identificar zonas mal abastecidas y organizar la actualización de la información con los productores y los municipios.
   ::
 
   ::use-case-card
   ---
   icon: i-lucide-heart-pulse
-  title: Salud
-  screenshot: /use-cases/screenshot-sante.webp
+  category: Salud
+  title: Un directorio compartido para orientar a los pacientes
+  question: ¿Dónde encontrar un fisioterapeuta que atienda a niños?
   link: https://carte.boostupsante.fr
-  linkLabel: Ver el mapa CPTS Boost'UP
+  linkLabel: Descubrir el proyecto de la CPTS Boost'Up Santé
   ---
-  Facilite el acceso a la atención sanitaria en su área. Las comunidades de profesionales sanitarios publican un directorio cartográfico interactivo de los profesionales de salud del territorio, filtrable por especialidad, accesibilidad y modalidad de atención — para que cada habitante encuentre el profesional adecuado, en el lugar correcto.
+  CartoGuide vincula los profesionales registrados en el Directorio sanitario Ameli (data.gouv.fr) con sus lugares de ejercicio cartografiados en OpenStreetMap.
+
+  La comunidad profesional territorial de salud (CPTS) enriquece estas fichas con la información recabada entre sus miembros — por ejemplo, especificando qué profesionales atienden a niños y en qué consulta.
+  ::
+
+  ::use-case-card
+  ---
+  icon: i-lucide-accessibility
+  category: Accesibilidad
+  title: Planificar sus desplazamientos por el campus
+  question: ¿Por qué entrada puedo llegar al anfiteatro en silla de ruedas?
+  link: https://plan.univ-brest.fr
+  linkLabel: Descubrir los talleres de cartografía de Tous EGO
+  ---
+  En la Universidad de Bretaña Occidental, estudiantes y personal recorren juntos el campus para registrar los obstáculos y los elementos que facilitan los desplazamientos.
+
+  En el marco del proyecto Tous EGO, estos relevamientos enriquecen OpenStreetMap. CartoGuide permite localizar puertas automáticas, ascensores o bordillos rebajados antes de desplazarse.
   ::
 
 ::

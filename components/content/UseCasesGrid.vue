@@ -14,7 +14,7 @@ const resolvedCtaTo = useLocaleTo(computed(() => props.ctaTo))
   <section class="py-16 sm:py-24">
     <UContainer>
       <SectionHeader :headline="headline" :title="title" :description="description" />
-      <div class="mt-12 grid gap-6 sm:grid-cols-2 lg:grid-cols-3">
+      <div class="mt-12 grid gap-6 sm:grid-cols-2">
         <MDCSlot :use="$slots.default" />
       </div>
       <div v-if="ctaLabel && resolvedCtaTo" class="mt-12 text-center">
