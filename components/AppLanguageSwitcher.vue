@@ -1,11 +1,10 @@
 <script setup lang="ts">
-const { t, locale, locales } = useI18n()
-const switchLocalePath = useSwitchLocalePath()
+const { t, locale, locales, setLocale } = useI18n()
 
 const localeItems = computed(() =>
   (locales.value as Array<{ code: string, name: string }>).map(l => ({
     label: l.name,
-    to: switchLocalePath(l.code as typeof locale.value),
+    onSelect: () => setLocale(l.code as typeof locale.value),
   })),
 )
 </script>
