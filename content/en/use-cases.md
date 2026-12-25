@@ -24,17 +24,28 @@ description: "CartoGuide adapts to the specific needs of each territorial sector
   category: Local authorities
   title: Better understanding local facilities and informing residents
   ---
-  **Which school district covers my address?**
 
-  Which childminders have a vacancy near me? Which roadworks notices apply to my street?
+    :::use-case-section
+    ---
+    question: Which school district covers my address?
+    link: https://carte.mairie-begles.fr/
+    linkLabel: Explore the Bègles map
+    ---
+    Which childminders have a vacancy near me? Which roadworks notices apply to my street?
 
-  CartoGuide lets residents browse the school map, locate public facilities and services, discover urban planning projects or identify protected areas.
+    CartoGuide lets residents browse the school map, locate public facilities and services, discover urban planning projects or identify protected areas.
+    :::
 
-  **Where should we install new bike racks?**
+    :::use-case-section
+    ---
+    question: Where should we install new bike racks?
+    link: https://www.teritorio.fr/fr/blogs/a-la-reunion-une-carte-touristique-qui-change-la-facon-de-gerer-les-donnees-du-territoire/
+    linkLabel: Read the CINOR case study
+    ---
+    In CartoGuide, local government staff cross-reference their GIS data with OpenStreetMap to identify public facilities without nearby bike parking. They verify on-site and update the municipal asset inventory.
 
-  In CartoGuide, local government staff cross-reference their GIS data with OpenStreetMap to identify public facilities without nearby bike parking. They verify on-site and update the municipal asset inventory.
-
-  This same inventory can feed an equipment observatory.
+    This same inventory can feed an equipment observatory.
+    :::
   ::
 
   ::use-case-card

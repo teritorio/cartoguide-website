@@ -24,17 +24,28 @@ description: "CartoGuide s'adapte aux besoins spécifiques de chaque secteur ter
   category: Collectivités territoriales
   title: Mieux connaître les équipements du territoire et informer les habitants
   ---
-  **De quelle école dépend mon adresse ?**
 
-  Quelles assistantes maternelles ont une place libre près de chez moi ? Quels arrêtés de travaux concernent ma rue ?
+    :::use-case-section
+    ---
+    question: De quelle école dépend mon adresse ?
+    link: https://carte.mairie-begles.fr/
+    linkLabel: Explorer la carte de Bègles
+    ---
+    Quelles assistantes maternelles ont une place libre près de chez moi ? Quels arrêtés de travaux concernent ma rue ?
 
-  Le CartoGuide permet aux habitants de consulter la carte scolaire, de localiser les équipements et les établissements publics, de découvrir les projets d'aménagement ou de repérer les zones protégées.
+    Le CartoGuide permet aux habitants de consulter la carte scolaire, de localiser les équipements et les établissements publics, de découvrir les projets d'aménagement ou de repérer les zones protégées.
+    :::
 
-  **Où installer de nouveaux arceaux à vélo ?**
+    :::use-case-section
+    ---
+    question: Où installer de nouveaux arceaux à vélo ?
+    link: https://www.teritorio.fr/fr/blogs/a-la-reunion-une-carte-touristique-qui-change-la-facon-de-gerer-les-donnees-du-territoire/
+    linkLabel: Lire le retour d'expérience de la CINOR
+    ---
+    Dans le CartoGuide, les agents croisent les données de leur système d'information géographique (SIG) et d'OpenStreetMap pour repérer les équipements publics sans stationnement vélo à proximité. Ils vérifient sur place et complètent l'inventaire du patrimoine communal.
 
-  Dans le CartoGuide, les agents croisent les données de leur système d'information géographique (SIG) et d'OpenStreetMap pour repérer les équipements publics sans stationnement vélo à proximité. Ils vérifient sur place et complètent l'inventaire du patrimoine communal.
-
-  Ce même inventaire peut alimenter un observatoire des équipements.
+    Ce même inventaire peut alimenter un observatoire des équipements.
+    :::
   ::
 
   ::use-case-card

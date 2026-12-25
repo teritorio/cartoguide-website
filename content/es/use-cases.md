@@ -24,17 +24,28 @@ description: "CartoGuide se adapta a las necesidades específicas de cada sector
   category: Colectividades territoriales
   title: Conocer mejor los equipamientos del territorio e informar a los habitantes
   ---
-  **¿De qué colegio depende mi domicilio?**
 
-  ¿Qué cuidadoras infantiles tienen plaza libre cerca de mí? ¿Qué avisos de obras afectan a mi calle?
+    :::use-case-section
+    ---
+    question: ¿De qué colegio depende mi domicilio?
+    link: https://carte.mairie-begles.fr/
+    linkLabel: Explorar el mapa de Bègles
+    ---
+    ¿Qué cuidadoras infantiles tienen plaza libre cerca de mí? ¿Qué avisos de obras afectan a mi calle?
 
-  CartoGuide permite a los habitantes consultar el mapa escolar, localizar equipamientos y servicios públicos, descubrir proyectos urbanísticos o identificar zonas protegidas.
+    CartoGuide permite a los habitantes consultar el mapa escolar, localizar equipamientos y servicios públicos, descubrir proyectos urbanísticos o identificar zonas protegidas.
+    :::
 
-  **¿Dónde instalar nuevos aparcabicicletas?**
+    :::use-case-section
+    ---
+    question: ¿Dónde instalar nuevos aparcabicicletas?
+    link: https://www.teritorio.fr/fr/blogs/a-la-reunion-une-carte-touristique-qui-change-la-facon-de-gerer-les-donnees-du-territoire/
+    linkLabel: Leer el caso de estudio de la CINOR
+    ---
+    En CartoGuide, los agentes cruzan los datos de su sistema de información geográfica (SIG) con OpenStreetMap para identificar equipamientos públicos sin aparcamiento de bicicletas cercano. Verifican in situ y completan el inventario del patrimonio municipal.
 
-  En CartoGuide, los agentes cruzan los datos de su sistema de información geográfica (SIG) con OpenStreetMap para identificar equipamientos públicos sin aparcamiento de bicicletas cercano. Verifican in situ y completan el inventario del patrimonio municipal.
-
-  Este mismo inventario puede alimentar un observatorio de equipamientos.
+    Este mismo inventario puede alimentar un observatorio de equipamientos.
+    :::
   ::
 
   ::use-case-card
