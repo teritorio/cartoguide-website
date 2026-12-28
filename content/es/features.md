@@ -121,7 +121,7 @@ title: Todo lo que sus usuarios necesitan para buscar, filtrar y moverse
   icon: i-lucide-earth
   title: Modo contribuidor y enlaces OSM
   video: /images/features/contributor-osm.webm
-  imagePosition: top
+  imagePosition: top left
   ---
   Active el modo contribuidor para mostrar, en cada ficha POI, enlaces hacia iD y JOSM, así como un enlace para añadir una nota OSM. Las contribuciones benefician a todo el ecosistema: Organic Maps, Géovélo, Komoot, France Bleu, SNCF, Apple Maps, IGN y muchos más.
   ::
