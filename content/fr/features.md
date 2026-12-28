@@ -308,7 +308,7 @@ description: "CartoGuide s'intègre nativement avec les principaux systèmes d'i
   title: GTFS — Transports en commun
   image: /images/features/placeholder.svg
   ---
-  Arrêts de bus, tramway, métro et train affichés à proximité de chaque point d'intérêt pour faciliter la mobilité sans voiture.
+  Arrêts de bus, tramway, métro et train affichés à proximité de chaque point d'intérêt pour faciliter la mobilité sans voiture. Un lien vers l'application web du transporteur est affiché lorsqu'il est disponible, pour consulter les horaires en temps réel.
   ::
 
   ::feature-item

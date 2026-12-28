@@ -308,7 +308,7 @@ description: "CartoGuide integrates natively with the main tourism information a
   title: GTFS — Public transport
   image: /images/features/placeholder.svg
   ---
-  Bus, tram, metro and train stops displayed near every point of interest to support car-free visitor mobility.
+  Bus, tram, metro and train stops displayed near every point of interest to support car-free visitor mobility. A link to the carrier's web application is shown when available, for real-time schedule information.
   ::
 
   ::feature-item
