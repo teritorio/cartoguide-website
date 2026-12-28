@@ -7,16 +7,11 @@ description: "CartoGuide deployed for local authorities, tourist offices, short 
 ---
 headline: Use Cases
 title: CartoGuide in practice
-description: "34 territorial organizations trust CartoGuide to showcase their data — from tourism to healthcare, including local food systems."
+description: "CartoGuide makes the territory visible. Implementing it is also an opportunity to understand it better."
 ---
 ::
 
 ::use-cases-grid
----
-headline: Sectors
-title: One solution, concrete use cases
-description: "CartoGuide adapts to the specific needs of each territorial sector, with custom configurations and data sources."
----
 
   ::use-case-card
   ---

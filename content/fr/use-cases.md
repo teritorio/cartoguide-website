@@ -7,16 +7,11 @@ description: "CartoGuide déployé pour les collectivités, offices de tourisme,
 ---
 headline: Cas d'usage
 title: CartoGuide en pratique
-description: "34 organisations territoriales font confiance à CartoGuide pour valoriser leurs données — du tourisme à la santé, en passant par l'alimentation locale."
+description: "Le CartoGuide donne à voir le territoire. Sa mise en œuvre est aussi l'occasion de mieux le connaître."
 ---
 ::
 
 ::use-cases-grid
----
-headline: Secteurs d'activité
-title: Une solution, des usages concrets
-description: "CartoGuide s'adapte aux besoins spécifiques de chaque secteur territorial, avec des configurations et des sources de données sur mesure."
----
 
   ::use-case-card
   ---
