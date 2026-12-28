@@ -306,7 +306,8 @@ description: "CartoGuide se integra de forma nativa con los principales sistemas
   ---
   icon: i-lucide-bus
   title: GTFS — Transporte público
-  image: /images/features/placeholder.svg
+  image: /images/features/gtfs.webp
+  imagePosition: top left
   ---
   Paradas de autobús, tranvía, metro y tren mostradas cerca de cada punto de interés para facilitar la movilidad sin coche. Se muestra un enlace a la aplicación web del transportista cuando está disponible, para consultar los horarios en tiempo real.
   ::
