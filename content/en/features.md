@@ -279,9 +279,10 @@ description: "CartoGuide integrates natively with the main tourism information a
   ---
   icon: i-lucide-map-pin
   title: OpenStreetMap
-  image: /images/features/placeholder.svg
+  image: /images/features/clearance-schema.svg
+  imagePosition: top left
   ---
-  Free and collaborative base with over 500 POI types. Contributor mode makes it easy to access OSM editors from each POI sheet to enrich the global database.
+  Free and collaborative base with over 500 POI types, quality-controlled by [Clearance](https://clearance.teritorio.xyz). Contributor mode makes it easy to access OSM editors from each POI sheet to enrich the global database.
   ::
 
   ::feature-item

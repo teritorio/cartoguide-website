@@ -279,9 +279,10 @@ description: "CartoGuide s'intègre nativement avec les principaux systèmes d'i
   ---
   icon: i-lucide-map-pin
   title: OpenStreetMap
-  image: /images/features/placeholder.svg
+  image: /images/features/clearance-schema.svg
+  imagePosition: top left
   ---
-  Base libre et collaborative avec plus de 500 types de POI. Le mode contributeur facilite l'accès aux éditeurs OSM depuis chaque fiche POI pour enrichir la base mondiale.
+  Base libre et collaborative avec plus de 500 types de POI, contrôlées par [Clearance](https://clearance.teritorio.xyz). Le mode contributeur facilite l'accès aux éditeurs OSM depuis chaque fiche POI pour enrichir la base mondiale.
   ::
 
   ::feature-item
