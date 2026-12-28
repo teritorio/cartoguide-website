@@ -281,6 +281,7 @@ description: "CartoGuide integrates natively with the main tourism information a
   title: OpenStreetMap
   image: /images/features/clearance-schema.svg
   imagePosition: top left
+  contain: true
   ---
   Free and collaborative base with over 500 POI types, quality-controlled by [Clearance](https://clearance.teritorio.xyz). Contributor mode makes it easy to access OSM editors from each POI sheet to enrich the global database.
   ::

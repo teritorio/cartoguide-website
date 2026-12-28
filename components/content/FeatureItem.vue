@@ -127,7 +127,8 @@ onUnmounted(() => {
             <img
               :src="image"
               :alt="title"
-              class="h-full w-full object-cover"
+              class="h-full w-full"
+              :class="contain ? 'object-contain' : 'object-cover'"
               :style="imagePosition ? { objectPosition: imagePosition } : undefined"
               loading="lazy"
             >
