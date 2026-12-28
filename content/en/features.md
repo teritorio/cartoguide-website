@@ -120,7 +120,8 @@ title: Everything your users need to find, filter and get around
   ---
   icon: i-lucide-earth
   title: Contributor mode and OSM links
-  image: /images/features/placeholder.svg
+  video: /images/features/contributor-osm.webm
+  imagePosition: top
   ---
   Enable contributor mode to display links to iD and JOSM as well as an OSM note creation link on each POI sheet. Contributions benefit the entire ecosystem: Organic Maps, Géovélo, Komoot, France Bleu, SNCF, Apple Maps, IGN and many others.
   ::
